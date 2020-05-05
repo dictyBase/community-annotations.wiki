@@ -1,6 +1,6 @@
 I came across this gene while looking for an ortholog of human lin-54, which itself is an ortholog of lin-54 from C.elegans.  The match to the human gene is marginal but the alignment with C elegans lin-54 looks more convincing (expect 2e-27; see below).
 
-Lin-54 was originally discovered in worms as a "synthetic multivulva B gene" which partipates in generating a signal from hypodermal cells that represses vulva formation by the vulva precursors.  The synthetic multivulva B group also includes the worm retinoblastoma homologue, as well as several other genes whose products are known to interact with retinoblastoma in other systems.  Newer studies in insects and mammals suggest that the "synmuv" gene products form several multiprotein complexes involved in mediating or moderating the effects of Rb on gene expression.  For example, see:
+Lin-54 was originally discovered in worms as a "synthetic multivulva B gene" which partipates in generating a signal from hypoderretinoblastoma homologue, as well as several other genes whose products are known to interact with retinoblastoma in other systems.  Newer studies in insects and mammals suggest that the "synmuv" gene products form several multiprotein complexes involved in mediating or moderating the effects of Rb on gene expression.  For example, see:
 
 Schmit F, Korenjak M, Mannefeld M, Schmitt K, Franke C, von Eyss B, Gagrica S,
 Hänel F, Brehm A, Gaubatz S. LINC, a human complex that is related to
