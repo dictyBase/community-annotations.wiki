@@ -1,0 +1,14 @@
+==Add a comment about this gene==
+DDB_G0272740 is similar to histone2a-related transcription factors of the '''Hap5'''/'''CBF'''/'''NF-Y''' family, which bind to the subsequence CCAAT.  These factors are known to control the transcription of multiple genes required for the G2/M transition [see Linhart et al, ''Cell Cycle'' '''4''', 1788-1797 (2005)].  Recent chip studies show that inhibition of CBF/NF-Y mediated transcription blocks this transition by interfering with the association of the TATA-binding protein TBP to the promoters of AuroraA and cyclinB1 [see Hu et al,  ''Nucleic Acids Research'' '''34''', 6272-6285 (2006)].
+
+DDB_G0272740 is threefold upregulated (''p''<3E-7) in a Dicty strain in which the retinoblastoma-like gene ''rblA'' has been disrupted (Doquang et al, in preparation).  Most genes associated with S-phase or mitosis are upregulated in this strain.  This is is consistent with the idea that factors of the the Hap5/CBF/NF-Y factors are involved in cell cycle progression in ''Dictyostelium'' as they are in animal cells.
+
+Harry MacWilliams, September 2009
+
+
+Closer examination of the blast results suggests that this gene does NOT code for an NF-Y subunit.  Dicty contains another gene which is more similar to metazoan NFY-gamma (nfyC), but neither this, nor nfyA or B, are Rb-regulated.  Real orthologs to DDB_G0272740 do seem to occur in some fungi, for instance Aspergillis and Ajellomyces, although there are none in budding yeast.  Insects also have a protein that is much more closely related to DDB_G0272740 than it is to nfyC; it is called chrac-16 and is a component of the chromatin accessibility complex (Corona et al, EMBO Journal 19, 3049-3059 (2000)).  Chrac-16 is expressed mainly in the first 6 hours of Drosophila development, corresponding to cleavage through germ band elongation; this is when most cell divisions occur.  In later stages of fly development, when endoreduplication occurs but no mitosis, chrac-16 epxression is not detectable.  This is consistent a role of chrac-16, and thus possibly DDB_G0272740, in the regulation of mitotic genes.
+
+Harry MacWilliams, March 2010
+
+= =
+return to [https://dictybase.org/gene/DDB_G0272740 DDB_G0272740 Gene Page]
