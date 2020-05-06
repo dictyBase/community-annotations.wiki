@@ -1,4 +1,5 @@
 This appears to be a gene fragment resulting from degeneration of a member of a large family of uncharacterised ''Dictyostelium'' genes, which encode proteins containing B-box zinc fingers and FNIP repeats. Although it seems unlikely to encode a functional protein, its mRNA as found to be expressed and responsive: it was significantly down-regulated six hours after ''Legionella pneumophila'' infection in AX4 cells (Li ''et al''., Cell Host Microbe. 2009 Sep 17;6(3):253-67). A closely related, apparently intact gene, DDB_G0279871, is similarly down-regulated, suggesting a connection with the response to infection.
+
 --[[User:Garethb@mrc-lmb.cam.ac.uk|Garethb@mrc-lmb.cam.ac.uk]] 05:44, 15 December 2010 (CST)
 
 = =
