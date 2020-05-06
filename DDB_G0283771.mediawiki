@@ -1,0 +1,10 @@
+DDB_G0283771 shows weak similarities to several kinesin family proteins.  The gene is overexpressed sixfold in a Dictyostelium strain lacking the Dicty retinoblastoma homolog rblA (Doquang et al, in preparation).   8 of the known Dicty kifs are overexpressed at least threefold in this strain, which presumably relates to a general overexpression of genes involved in DNA synthesis and mitosis.  This supports the assignment of DDB G0283771 as a kif, and suggests a role in cell cycle progression.
+
+Harry MacWilliams, April 2009
+
+In a cold-synchronization experiment, DDB_G0283771 showed an expression profile strongly similar to that of known cell cycle genes (correlation coefficient with cycB profile, 0,92).  This further supports the idea that this is a cell cycle gene.
+
+HKM, July 2010
+
+= =
+return to [https://dictybase.org/gene/DDB_G0283771 DDB_G0283771 Gene Page]
