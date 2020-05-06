@@ -10,7 +10,7 @@ Guder et al (2006).  An ancient Wnt-Dickkopf antagonism in Hydra.  Development '
 
 Krupnik et al (1999) Functional and structural diversity of the human Dickkopf gene family.  Gene '''238''', 301-313)
 
-Niehrs 2006).  Function and biological roles of the Dickkopf family of Wnt modulators.  Oncogene '''25''', 7469-7481
+Niehrs (2006).  Function and biological roles of the Dickkopf family of Wnt modulators.  Oncogene '''25''', 7469-7481
 
 Yue et al (2008)  Downregulation of Dkk3 activatates beta-catenin/TCF-4 signaling in lung cancer.  Carcinogenesis '''29''', 84-92
 
