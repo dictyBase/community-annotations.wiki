@@ -1,0 +1,6 @@
+DDB_G0284003 is similar to Ndc80, a subunit of the kinetochore complex involved in microtubule binding and the spindle assembly checkpoint (review: Ciferri et al, FEBS Letters 581, 2862-9 (2007)). DDB G0284003 is overexpressed 16-fold in a Dictyostelium strain lacking the retinoblastoma-like gene rblA (Doquang et al, in preparation).  The majority of genes involved in mitosis and DNA replication are overexpressed in this strain; this suggests a role for DDB G0284003 in Dictyostelium cell cycle progression.
+
+Harry MacWilliams, April 2009
+
+= =
+return to [https://dictybase.org/gene/DDB_G0284003 ndc80 Gene Page]
