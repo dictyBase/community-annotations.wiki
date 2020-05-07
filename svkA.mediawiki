@@ -11,7 +11,7 @@ So far, we were NOT successful in knocking out Krs2 ([[GeneDDB0216375|DDB0216375
 '''Figure 1: Phylogenetic tree of Ste20-like kinases in ''Dictyostelium discoideum''
 '''
 
-== '''A nomenclature for 17 Ste20-like kinase in ''Dictyostelium discoideum'' ''' ==
+== '''A nomenclature for 17 Ste20-like kinase in Dictyostelium discoideum''' ==
 
 {| 
 !width="200"|DictyBase ID/''gene name''
