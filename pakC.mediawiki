@@ -13,7 +13,7 @@ The Schleicher group is currently investigating the knockout phenotypes.
 Goldberg, J.M., Manning, G., Liu, A., Fey, P., Pilcher, K.E., Xu, Y., and Smith, J.L. (2006). The dictyostelium kinome--analysis of the protein kinases from a simple model organism. PLoS Genet. 2, e38.[[http://dx.doi.org/10.1371/journal.pgen.0020038]]
 
 = =
-==Correct pakC protein sequence with a Glu (E) residue at position 5==
+== Correct pakC protein sequence with a Glu (E) residue at position 5 ==
 
 <pre>
 MISLEDLSPTLWKSPDKEGELKKQGHVVKNWKKRKFIIQNDMLFYFKDKEERPVGAVPLRM
