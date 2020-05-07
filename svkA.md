@@ -7,7 +7,7 @@ The Schleicher group is currently working with 13 Ste20-kinases (excluding the P
 To elucidate the function of these kinases we are analyzing the phenotypes of knockouts and GFP-fusion proteins. 
 So far, we were NOT successful in knocking out Krs2 ([[GeneDDB0216375|DDB0216375]]), a protein that contains four repeats of a calpain-domain-III, and PakG ([[PakG|DDB0229411]]). For the other 11 Ste20-like kinases knockout mutants have been isolated. 
 
-[[Image:Ste20_tree_for_dictybase.jpg|300px|phylogenetic tree of Ste20 kinases]]
+[[https://github.com/dictyBase/community-annotations/blob/master/images/Ste20_tree_for_dictybase.jpg]]
 '''Figure 1: Phylogenetic tree of Ste20-like kinases in ''Dictyostelium discoideum''
 '''
 
