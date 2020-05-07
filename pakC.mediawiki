@@ -13,4 +13,4 @@ The Schleicher group is currently investigating the knockout phenotypes.
 Goldberg, J.M., Manning, G., Liu, A., Fey, P., Pilcher, K.E., Xu, Y., and Smith, J.L. (2006). The dictyostelium kinome--analysis of the protein kinases from a simple model organism. PLoS Genet. 2, e38.[[http://dx.doi.org/10.1371/journal.pgen.0020038]]
 
 
-return to [http://dictybase.org/db/cgi-bin/gene_page.pl?dictybaseid= DDB_G0267450 pakC Gene Page]
+return to [http://dictybase.org/db/cgi-bin/gene_page.pl?dictybaseid=DDB_G0267450 pakC Gene Page]
