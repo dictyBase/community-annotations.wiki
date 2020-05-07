@@ -75,7 +75,7 @@ The nomenclature is based on phylogenetic relationships. Dst stands for ''Dictyo
 
 == Sevkin - The first member of Ste20-like kinases in ''D. discoideum'' ==
 
-Sevkin was shown to phosphorylate the actin fragmenting protein [[sevA|severin]] ''in vitro'' (Eichinger ''et al.'', 1998). The Schleicher group is currently characterizing the knockout phenotype. More soon ...
+Sevkin was shown to phosphorylate the actin fragmenting protein [https://dictybase.org/gene/DDB_G0289327 sevA] ''in vitro'' (Eichinger ''et al.'', 1998). The Schleicher group is currently characterizing the knockout phenotype. More soon ...
 
 
 == '''References''' ==
