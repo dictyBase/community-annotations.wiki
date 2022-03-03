@@ -64,11 +64,11 @@ So far, we were NOT successful in knocking out Krs2 ([[GeneDDB0216375|DDB0216375
 |- 
 | [[Fray1|DDB0230012]]/''fray1''	
 | DFray1
-|
-|- 
+| FRAY Ste20-like kinase subfamily 
+|-
 | [[Fray2|DDB0229911]]/''fray2''	
 | DFray2
-|
+| FRAY Ste20-like kinase subfamily 
 |- 
 |}
 The nomenclature is based on phylogenetic relationships. Dst stands for ''Dictyostelium'' Ste20-like kinase and should make association to the well characterized MSTs in higher organisms. PakE to PakG is the nomenclature suggested by Goldberg ''et al.'' based on the presence of functional PBD/CRIB domains N-terminal of the kinase domain. DFray names the ''D. discoideum'' homologs of the ''drosophila'' kinase fray.
