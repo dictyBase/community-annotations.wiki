@@ -38,11 +38,11 @@ So far, we were NOT successful in knocking out Krs2 ([[GeneDDB0216375|DDB0216375
 | DstB
 | 
 |- 
-| [[GeneDDB0216379|DDB0216379]]/[[dst3|''dst3'']]	
+| [[Dst3|DDB0216379]]/''dst3''	
 | DstC
 | 
 |- 
-| [[GeneDDB0216374|DDB0216374]]/[[dst4|''dst4'']]
+| [[Dst4|DDB0216374]]/''dst4''
 | DstD
 | 
 |- 
@@ -62,11 +62,11 @@ So far, we were NOT successful in knocking out Krs2 ([[GeneDDB0216375|DDB0216375
 | [[PakH]]
 | contains PDB/CRIB domain
 |- 
-| [[GeneDDB0230012|DDB0230012]]/[[fray1|''fray1'']]	
+| [[Fray1|DDB0230012]]/''fray1''	
 | DFray1
 |
 |- 
-| [[GeneDDB0229911|DDB0229911]]/[[fray2|''fray2'']]	
+| [[Fray2|DDB0229911]]/''fray2''	
 | DFray2
 |
 |- 
