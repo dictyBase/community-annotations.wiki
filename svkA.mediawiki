@@ -26,16 +26,16 @@ So far, we were NOT successful in knocking out Krs2 ([[GeneDDB0216375|DDB0216375
 | [[KrsA]]
 | Ste20-like kinase, CK-II/MST-subfamily
 |- 
-| [[Krs2|DDB0216375]]/''krsB'' 
+| [[KrsB|DDB0216375]]/''krsB'' 
 | [[KrsB]]
 | contains 4x Calpain-domain III  
 |- 
-| [[DstA|DDB0216377]]/''dst1''	
+| [[Dst1|DDB0216377]]/''dst1''	
 | [[Dst1]]
 | Ste20-like kinase
 |- 
-| [[GeneDDB0216378|DDB0216378]]/[[dst2|''dst2'']]	
-| DstB
+| [[Dst2|DDB0216378]]/''dst2''
+| [[Dst2]]
 | 
 |- 
 | [[GeneDDB0216379|DDB0216379]]/[[dst3|''dst3'']]	
