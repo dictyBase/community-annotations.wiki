@@ -26,12 +26,12 @@ So far, we were NOT successful in knocking out Krs2 ([[GeneDDB0216375|DDB0216375
 | Krs1
 | 
 |- 
-| [[GeneDDB_G0267978]]/''krsB'' 
+| [[Krs2|DDB0216375]]/''krsB'' 
 | [[krsB]]
 | contains 4x Calpain-domain III  
 |- 
-| [[Dst1|DDB0216377]]/''dst1''	
-| [[DstA]]
+| [[DstA|DDB0216377]]/''dst1''	
+| [[Dst1]]
 | Ste20-like kinase
 |- 
 | [[GeneDDB0216378|DDB0216378]]/[[dst2|''dst2'']]	
