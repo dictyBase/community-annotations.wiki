@@ -22,12 +22,12 @@ So far, we were NOT successful in knocking out Krs2 ([[GeneDDB0216375|DDB0216375
 | severin kinase/sevkin
 | 
 |- 
-| DDB0191170/[[krsA|''krsA'']] 
-| Krs1
+| [[KrsA|DDB0191170/''krsA''
+| [[KrsA]]
 | 
 |- 
 | [[Krs2|DDB0216375]]/''krsB'' 
-| [[krsB]]
+| [[KrsB]]
 | contains 4x Calpain-domain III  
 |- 
 | [[DstA|DDB0216377]]/''dst1''	
