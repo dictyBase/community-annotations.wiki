@@ -31,7 +31,7 @@ So far, we were NOT successful in knocking out Krs2 ([[GeneDDB0216375|DDB0216375
 | contains 4x Calpain-domain III  
 |- 
 | [[Dst1|DDB0216377]]/''dst1''	
-| DstA
+| [[DstA]]
 | 
 |- 
 | [[GeneDDB0216378|DDB0216378]]/[[dst2|''dst2'']]	
