@@ -2,9 +2,7 @@
 
 The gene ''krsA'' codes for the protein Krs1, a Ste20-like kinase from the GCK-II/MST-subfamily.
 
-
 At the severin kinase page ([[svkA]]) more information about the Ste20-like kinases is available.
-
 
 The phenotype of the krs1 knockout and GFP-fusion protein is published:
 
