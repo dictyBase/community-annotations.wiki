@@ -22,9 +22,9 @@ So far, we were NOT successful in knocking out Krs2 ([[GeneDDB0216375|DDB0216375
 | severin kinase/sevkin
 | 
 |- 
-| [[KrsA|DDB0191170/''krsA''
+| [[KrsA|DDB0191170]]/''krsA''
 | [[KrsA]]
-| 
+| Ste20-like kinase, CK-II/MST-subfamily
 |- 
 | [[Krs2|DDB0216375]]/''krsB'' 
 | [[KrsB]]
