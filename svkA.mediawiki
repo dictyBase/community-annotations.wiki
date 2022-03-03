@@ -32,7 +32,7 @@ So far, we were NOT successful in knocking out Krs2 ([[GeneDDB0216375|DDB0216375
 |- 
 | [[Dst1|DDB0216377]]/''dst1''	
 | [[DstA]]
-| 
+| A Ste20-like kinase
 |- 
 | [[GeneDDB0216378|DDB0216378]]/[[dst2|''dst2'']]	
 | DstB
