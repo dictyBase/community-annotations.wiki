@@ -1,7 +1,19 @@
 __TOC__
 
 =The mitochondrial carrier family (MCF)=
-MCF proteins are located mainly in the inner mitochondrial membrane and mediate the transport of a broad variety of metabolites and cofactors. They consist of three tandem repeats of a domain of approximately 100 residues, each domain containing two transmembrane (TM) helices ([[MCF_Fig1|Fig1]]). MCF proteins are easily recognized by three repeats of a bipartite signature. The first part, <tt>Px[DE]xh[KR]x[KR]</tt> (where h is usually hydrophobic), is separated from the second part of the signature, <tt>[DE]Gxxxx[FYW][KR]G</tt>, by 20 to 30 residues. At the structural level, the proline residues of the first motif of the profile induce kinks in the odd-numbered TM helices H1, H3, and H5 whereas the second motif is located in the short helices h<sub>1-2</sub>, h<sub>3-4</sub>, and h<sub>5-6</sub> facing the mitochondrial matrix.
+MCF proteins are located mainly in the inner mitochondrial membrane and mediate the transport of a broad variety of metabolites and cofactors. They consist of three tandem repeats of a domain of approximately 100 residues, each domain containing two transmembrane (TM) helices ([[MCF_Fig1|Fig1]]). 
+
+
+[[https://github.com/dictyBase/community-annotations/blob/master/images/MCF_Fig1_model.jpg]]
+
+
+'''Figure 1: Schematic diagram of the secondary structure of the MCF proteins.
+'''
+
+''The positioning of the two parts of the three MCF signatures on the polypeptide chain is indicated by white- and black dots for the first- and second half, respectively. ''
+
+
+MCF proteins are easily recognized by three repeats of a bipartite signature. The first part, <tt>Px[DE]xh[KR]x[KR]</tt> (where h is usually hydrophobic), is separated from the second part of the signature, <tt>[DE]Gxxxx[FYW][KR]G</tt>, by 20 to 30 residues. At the structural level, the proline residues of the first motif of the profile induce kinks in the odd-numbered TM helices H1, H3, and H5 whereas the second motif is located in the short helices h<sub>1-2</sub>, h<sub>3-4</sub>, and h<sub>5-6</sub> facing the mitochondrial matrix.
 
 =The mitochondrial ADP/ATP carrier=
 On the basis of the typical MCF signature indicated above, it was found that the genome of Dictyostelium discoideum harbors 31 genes encoding different MCF proteins (Satre et al., 2007). Further phylogenetic analysis (see [[MCF_Fig2|Fig2]]), sequence comparison to MCF proteins characterized in other organisms and identification of the amino acids involved in the substrate selectivity filter (Kunji and Robinson, 2006; Nury et al., 2006) show that Dictyostelium MCF members belong to different substrate classes including 13 nucleotide carriers, 10 amino acid carriers, 3 uncoupler proteins, 3 keto acid carriers, 1 Pi carrier and 1 iron carrier (mitoferrin) as detailed below.
