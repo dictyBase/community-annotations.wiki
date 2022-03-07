@@ -32,8 +32,8 @@ Further phylogenetic analysis a sequence comparison to MCF proteins characterize
 * '''Amino acid carrier class:''' [[mcfD|DDB0237604]]/''mcfD'', [[mcfG|DDB0237597]]/''mcfG'', [[mcfL|DDB0237605]]/''mcfL'', [[mcfS|DDB0234097]]/''mcfS'', [[mcfY|DDB0234132]]/''mcfY'' (carnitine or ornithine); [[mcfE|DDB0237609]]/''mcfE'', [[mcfO|DDB0234089]]/''mcfO'', [[mcfU|DDB0234110]]/''mcfU'', [[mcfX|DDB0234131]]/''mcfX'' (aspartate/glutamate).
 * '''Keto acid class:''' [[mcfJ|DDB0237610]]/''mcfJ'', [[mcfT|DDB0234109]]/''mcfT'' (2-oxodicarboxylate); [[mcfZ|DDB0229992]]/''mcfZ'' (dicarboxylate/tricarboxylate).
 * '''Uncoupler protein type:''' [[ucpA|DDB0237606]]/''ucpA'', [[ucpB|DDB0233499]]/''ucpB'', [[ucpC|DDB0234071]]/''ucpC (H+ - fatty acids)
-* '''Pi carrier:''' [[http://dictybase.org/db/cgi-bin/gene_page.pl?feature_id=220092 McfN]]
-* '''Iron carrier:''' [[http://dictybase.org/db/cgi-bin/gene_page.pl?feature_id=160627 McfF]] (mitoferrin)
+* '''Pi carrier:''' [[mcfN|DDB0233888]]/''mcfN''
+* '''Iron carrier:''' [[mcfF|DDB0237598]]/''mcfF (mitoferrin)
 
 =References=
 
