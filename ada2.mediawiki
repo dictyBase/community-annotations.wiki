@@ -9,12 +9,9 @@ In addition, DDB_G0280079 shows a developmental trajectory similar to those of m
 It seems reasonable to suppose that DDB_G0280079 is part of the Dictyostelium cell-cycle transcriptional hierarchy.   Its target genes in Dicty are at present unknown.
 
 Harry MacWilliams, June 2010
+  
 
-
-
-
-
-
+==Add a comment about this gene==
 
 = =
 return to [https://dictycr.org/gene/ada2]
