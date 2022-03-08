@@ -6,12 +6,14 @@ The yeast gene shows a weak but fairly convincing cell cycle regulation, with th
 
 In addition, DDB_G0280079 shows a developmental trajectory similar to those of most genes involved in cell cycle progression (see DictyExpress).  Finally, the promoter contains an element (GCGCCCAAA) which is highly enriched in the promoters of Dictyostelium cell cycle genes.
 
-It seems reasonable to suppose that DDB_G0280079 is part of the Dictyostelium cell-cycle transcriptional hierarchy.   Its target genes in Dicty are at present unknown.
+It seems reasonable to suppose that DDB_G0280079 is part of the Dictyostelium cell-cycle transcriptional hierarchy. Its target genes in Dicty are at present unknown.
+
 
 Harry MacWilliams, June 2010
   
 
 ==Add a comment about this gene==
+
 
 = =
 return to [https://dictycr.org/gene/ada2]
