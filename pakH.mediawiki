@@ -14,6 +14,4 @@ Goldberg, J.M., Manning, G., Liu, A., Fey, P., Pilcher, K.E., Xu, Y., and Smith,
 ==Add a comment about this gene==
 
 
-pakH is duplicated on chromosome 2 in AX4: 
-return to [http://dictybase.org/db/cgi-bin/gene_page.pl?dictybaseid=DDB0229408 pakH-1 Gene Page]
-and [http://dictybase.org/db/cgi-bin/gene_page.pl?dictybaseid=DDB_G0273865 pakH-2 Gene Page]
+pakH is duplicated on chromosome 2 in AX4: pakH-1 and pakH-2
