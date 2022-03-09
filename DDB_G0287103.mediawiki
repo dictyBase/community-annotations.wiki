@@ -3,4 +3,4 @@ DDB G0287103 is similar to timeless, which has been shown in Drosophila to form 
 Harry MacWilliams, April 2009
 
 = =
-return to [https://dictybase.org/gene/DDB_G0287103 DDB_G0287103 Gene Page]
+return to [https://dictycr.org/gene/DDB_G0287103 DDB_G0287103 Gene Page]
