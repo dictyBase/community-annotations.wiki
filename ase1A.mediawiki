@@ -6,7 +6,7 @@ Harry MacWilliams, May 2009
 
 Dicty actually has two Ase1 family genes.  The other one, DDB_G0284219 is not retinoblastoma-regulated (overexpression factor 1.09).  Comparison of the two genes in a cell cycle synchronization experiment shows that Ase1A is mainly expressed shortly before cells enter mitosis/Sphase.  The roughly 2.5 to 3-fold increase at T1, over the level in unsychronized cells, is comparable to the 2.9-fold maximal increase in BrdU labelling.  This gene may thus be expressed near-exclusively in a short pre-mitotic period.  The cell-cycle modulation of Ase1A seems greater than one would expect from its retinoblastoma regulation alone, and additional factors may be involved.  
 
-DDB_G0284219, in contrast, shows a flat expression profile throughout the cell cycle.  In DictyExpress, DDB_G0280249 shows the developmental profile typical of cell cycle genes in both Dd and Dp, while the developmental trajectory of DDB_G0284219 is flat in both species.  The differing expression profiles of the two genes thus suggest that DDB_G0280249 functions in mitosis, while DDB_G0284219 has mainly interphase functions. 
+DDB_G0284219, in contrast, shows a flat expression profile throughout the cell cycle.  In DictyExpress, Ase1A shows the developmental profile typical of cell cycle genes in both Dd and Dp, while the developmental trajectory of DDB_G0284219 is flat in both species.  The differing expression profiles of the two genes thus suggest that DDB_G0280249 functions in mitosis, while DDB_G0284219 has mainly interphase functions. 
 
 Harry MacWilliams, July 2010 
 
