@@ -10,4 +10,4 @@ Closer examination of the blast results suggests that this gene does NOT code fo
 Harry MacWilliams, March 2010
 
 = =
-return to [https://dictycr.org/gene/DDB_G0272740]
+return to [https://dictycr.org/gene/DDB_G0272740 DDB_G0272740 Gene page]
