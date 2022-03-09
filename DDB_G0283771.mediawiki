@@ -7,4 +7,4 @@ In a cold-synchronization experiment, DDB_G0283771 showed an expression profile 
 HKM, July 2010
 
 = =
-return to [https://dictybase.org/gene/DDB_G0283771 DDB_G0283771 Gene Page]
+return to [https://dictycr.org/gene/DDB_G0283771 DDB_G0283771 Gene Page]
