@@ -19,4 +19,4 @@ Pascale Gaudet 20 October 2009
 
 
 
-return to [[https://dictycr.org/gene/DDB_G0288015 arrH Gene page]
+return to [https://dictycr.org/gene/DDB_G0288015 arrH Gene page]
