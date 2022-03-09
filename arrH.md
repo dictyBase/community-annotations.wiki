@@ -23,4 +23,4 @@ Pascale Gaudet 20 October 2009
 
 
 = =
-return to [https://dictycr.org/gene/arrH]
+return to [[https://dictycr.org/gene/arrH]]
