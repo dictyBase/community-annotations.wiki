@@ -21,4 +21,4 @@ June 9, 2008
 Harry K. MacWilliams
 
 = =
-return to [https://dictycr.org/gene/DDB0266817 DDB_G0289497 Gene Page]
+return to [https://dictycr.org/gene/DDB_G0289497 DDB_G0289497 Gene Page]
