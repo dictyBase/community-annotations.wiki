@@ -18,4 +18,5 @@ We have found very similar results including human, C. elegans and D. melanogast
 Pascale Gaudet 20 October 2009
 
 
-return to [[https://dictycr.org/gene/DDB_G0288015]] arrH gene page
+
+return to [[https://dictycr.org/gene/DDB_G0288015 arrH Gene page]
