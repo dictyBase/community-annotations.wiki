@@ -91,4 +91,4 @@ Goldberg, J.M., Manning, G., Liu, A., Fey, P., Pilcher, K.E., Xu, Y., and Smith,
 Meino Rohlfs, August 2006
 
 
-return to [https://dictybase.org/gene/DDB_G0286359 svkA Gene Page]
+return to [https://dictycr.org/gene/DDB_G0286359 svkA Gene Page]
