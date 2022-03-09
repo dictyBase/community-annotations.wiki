@@ -18,9 +18,6 @@ We have found very similar results including human, C. elegans and D. melanogast
 Pascale Gaudet 20 October 2009
 
 
-----
-
-
 
 
 
