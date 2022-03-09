@@ -5,3 +5,7 @@ DDB_G0277331 is fivefold overexpressed in a Dicty strain in which the retinoblas
 It thus appears likely that DDB_G0277331 is part of a network controlling cell-cycle-specific gene expression in ''Dictyostelium.''
 
 Harry MacWilliams, October 2009
+
+
+= =
+return to [https://dictycr.org/gene/DDB_G0277331]
