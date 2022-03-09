@@ -10,4 +10,4 @@ It thus seems plausible that DDB_G0276451 is a cell-cycle regulated, antiprolife
 Harry MacWilliams, May 2010
 
 = =
-return to [https://dictybase.org/gene/DDB_G0276451 DDB_G0276451 Gene Page]
+return to [https://dictycr.org/gene/DDB_G0276451 DDB_G0276451 Gene Page]
