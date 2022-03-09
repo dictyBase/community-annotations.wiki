@@ -8,4 +8,4 @@ Harry MacWilliams, September 2009
 
 
 = =
-return to [http://dictybase.org/db/cgi-bin/gene_page.pl?dictybaseid=DDB0220508 bdp1 Gene Page]
+return to [http://dictycr.org/gene/DDB_G0283405 bdp1 Gene Page]
