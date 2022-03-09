@@ -3,4 +3,4 @@ This appears to be a gene fragment resulting from degeneration of a member of a 
 Gareth Bloomfield, December 2010
 
 = =
-return to [https://dictybase.org/gene/DDB_G0279893 DDB_G0279893 Gene Page]
+return to [https://dictycr.org/gene/DDB_G0279893 DDB_G0279893 Gene Page]
