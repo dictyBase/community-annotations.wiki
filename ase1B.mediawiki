@@ -10,7 +10,7 @@ DDB_G0284219, in contrast, shows a flat expression profile throughout the cell c
 
 Harry MacWilliams, July 2010 
 
-[[https://github.com/dictyBase/community-annotations/blob/master/images/Ase1_family_genes.png]]
+[[https://user-images.githubusercontent.com/1349602/157701018-ef6d778c-d02c-4eaf-9d97-97d3675bbac3.png]]
 
 
 
