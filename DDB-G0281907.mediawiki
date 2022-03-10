@@ -6,7 +6,7 @@ Ctf18 is another protein with similar function.  The tree below supports the ide
 
 Elg1 is required for S-phase progression in yeast; the most recent publication suggests a role in (replication-coupled?) double-strand break repair (Ogiwara et al, NAR 35, 353-362(2007)).  
 
-DDB_G0281907 is ninefold overexpressed (p<2e-27) in a Dicty strain in which the retinoblastoma-like gene rblA has been disrupted (Doquang et al, in preparation).  Most genes with roles in cell cycle progression are overexpressed in this strain, and most overexpressed genes have identifiable roles in cell cycle progression.  It thus seems likely that DDB_G0281907 plays a role in Dictyostelium cell cycle progression.
+DDB_G0281907 is ninefold overexpressed in a Dicty strain in which the retinoblastoma-like gene rblA has been disrupted (Doquang et al, in preparation).  Most genes with roles in cell cycle progression are overexpressed in this strain, and most overexpressed genes have identifiable roles in cell cycle progression.  It thus seems likely that DDB_G0281907 plays a role in Dictyostelium cell cycle progression.
 
 Harry MacWilliams, December 2009
 
