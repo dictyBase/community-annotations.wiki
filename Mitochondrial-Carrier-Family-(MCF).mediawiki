@@ -4,7 +4,7 @@ __TOC__
 MCF proteins are located mainly in the inner mitochondrial membrane and mediate the transport of a broad variety of metabolites and cofactors. They consist of three tandem repeats of a domain of approximately 100 residues, each domain containing two transmembrane (TM) helices. 
 
 
-[[https://github.com/dictyBase/community-annotations/blob/master/images/MCF_Fig1_model.jpg]]
+[[https://user-images.githubusercontent.com/1349602/157702540-9826e4ea-fb22-4a53-a7c4-9ff9a31516f0.jpg]]
 
 
 '''Figure 1: Schematic diagram of the secondary structure of the MCF proteins.
@@ -19,7 +19,7 @@ MCF proteins are easily recognized by three repeats of a bipartite signature. Th
 On the basis of the typical MCF signature indicated above, it was found that the genome of Dictyostelium discoideum harbors 31 genes encoding different MCF proteins (Satre et al., 2007). 
 
 
-[[https://github.com/dictyBase/community-annotations/blob/master/images/800px-Fig2_tree.jpg]]
+[[https://user-images.githubusercontent.com/1349602/157701422-6adbd874-ff53-45a3-81e9-22eb5558d11a.jpg]]
 
 '''Figure 2: Phylogenetic tree of MCF members in Dictyostelium discoideum.
 '''
