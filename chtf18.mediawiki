@@ -5,7 +5,7 @@ Dictyostelium has a clear ortholog of DCC1, and a possible ortholog of CTF8 (DDB
 
 Harry MacWilliams, November 2009
  
-----------------------------------------
+
 
 A tree comparing rfc1, ctf18, and another rfc1-family protein, elg1, from various organisms, including Dicty, can be seen on the community annotation page for [https://github.com/dictyBase/community-annotations/wiki/DDB-G0281907 DDB_G0281907].  This tree makes it fairly clear that Dicty has orthologs of all three.
 
