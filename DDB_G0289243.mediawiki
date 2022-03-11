@@ -4,7 +4,7 @@ The mammalian FNIP1 and FNIP2 proteins are closely related and appear to be repr
 
 In mammals, the exact mechanism of folliculin-associated carcinogenesis does not seem to be understood.  FNIP is not identifiable in yeast, and although yeast does appear to have a possible folliculin homolog, called LST7, which affects hydroxyurea sensitivity and interacts with TOR, the yeast folks do not seem to have noticed it.  Thus LST7 is discussed mainly in connection with the post-golgi secretory pathway ([https://www.yeastgenome.org/locus/S000003289 LST7]).   Another Dicty gene with links to renal cancer is the putative ''niban'' ortholog [[DDB_G0267786]].
 
-If there is anybody still interested in the metabolic functions of TOR in Dicty, these genes might make a interesting objects for study.
+If there is anybody still interested in the metabolic functions of TOR in Dicty, these genes might make interesting objects for study.
 
 Harry MacWilliams, July 2010
 
