@@ -4,7 +4,6 @@ SMC proteins are involved in sister chromosome cohesion and mitotic chromosome c
 DDB_G0270072 is overexpressed 23-fold, a really exceptional value.
 
 Three further features argue for a cell cycle role of DDB_GO270072:
- 
 *The DDB_G0270072 promoter contains a subsequence (AATTGCGCGC) which fulfills the E2F binding consensus.  Similar elements are found in the promoters of many Dicty cell cycle genes, including all Dicty SMC genes.
 
 *DDB_G0270072 shows a developmental expression trajectory resembling those of most cell cycle genes.  In D. discoideum there is an additional expression at T24, when most cell cycle genes are silent; this late expression is missing, however, in D. purpureum.
