@@ -1,0 +1,10 @@
+DDB G0267904 is a wd-repeat protein with moderate similarity to AND-1, also known as CTF4, a wd40 and HMG-box containing protein originally discovered in Xenopus. (see Franke et al, AND-1, a natural chimeric DNA-binding protein, combines an HMG-box with regulatory WD-repeats. Journal of Cell Science 110, 1051-1062)
+
+AND-1/CTF4 participates in loading the MCM2-7 helicase complex at the initiation of DNA replication (see Zhu et al, Genes and Development 21, 2288-2299 (2007), also Tanaka et al, Genes to Cells 14, 807-20 (2009).  Recent work suggests that AND-1/CTF4 links sister chromatid cohesion with DNA replication (see Tanaka et al, Genes to Cells 14, 991-1001 (2009).
+
+DDB G0267904 is overexpressed 12-fold [1299 hits to 99; ''p''<1e-210] in a Dicty strain lacking the retinoblastoma-like gene rblA.  Most genes associated with cell cycle progression are overexpressed in these cells (Doquang et al, in preparation).  The overexpression factor for DDB_GO267904 is similar to that observed for the MCM subunits, as well as DNA polymerase alpha, delta and episilon subunits. 
+
+Harry MacWilliams, August 2009
+
+= =
+return to [https://dictycr.org/gene/DDB_G0267904 DDB_G0267904 Gene Page]
