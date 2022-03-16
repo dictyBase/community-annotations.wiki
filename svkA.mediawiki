@@ -81,11 +81,11 @@ Sevkin was shown to phosphorylate the actin fragmenting protein [https://dictyba
 == '''References''' ==
 
 
-Arasada, R., Son, H., Ramalingam, N., Eichinger, L., Schleicher, M., and Rohlfs, M. (2006). Characterization of the Ste20-like kinase Krs1 of Dictyostelium discoideum. ''Eur. J. Cell Biol.'', in press. [[http://linkinghub.elsevier.com/retrieve/pii/S0171-9335(06)00106-3]]
+Arasada, R., Son, H., Ramalingam, N., Eichinger, L., Schleicher, M., and Rohlfs, M. (2006). Characterization of the Ste20-like kinase Krs1 of Dictyostelium discoideum. ''Eur. J. Cell Biol.'',([https://pubmed.ncbi.nlm.nih.gov/16842885 16842885]).
 
-Eichinger, L., Bahler, M., Dietz, M., Eckerskorn, C., and Schleicher, M. (1998). Characterization and cloning of a Dictyostelium Ste20-like protein kinase that phosphorylates the actin-binding protein severin. ''J. Biol. Chem.'' 273, 12952-12959. [[http://www.jbc.org/cgi/content/abstract/273/21/12952]]
+Eichinger, L., Bahler, M., Dietz, M., Eckerskorn, C., and Schleicher, M. (1998). Characterization and cloning of a Dictyostelium Ste20-like protein kinase that phosphorylates the actin-binding protein severin. ''J. Biol. Chem.'' 273, 12952-12959. ([https://pubmed.ncbi.nlm.nih.gov/9582328 9582328])
 
-Goldberg, J.M., Manning, G., Liu, A., Fey, P., Pilcher, K.E., Xu, Y., and Smith, J.L. (2006). The dictyostelium kinome--analysis of the protein kinases from a simple model organism. ''PLoS Genet.'' 2, e38. [[http://dx.doi.org/10.1371/journal.pgen.0020038]]
+Goldberg, J.M., Manning, G., Liu, A., Fey, P., Pilcher, K.E., Xu, Y., and Smith, J.L. (2006). The dictyostelium kinome--analysis of the protein kinases from a simple model organism. ''PLoS Genet.'' 2, e38 ([https://pubmed.ncbi.nlm.nih.gov/16596165 16596165]).
 
 
 Meino Rohlfs, August 2006
