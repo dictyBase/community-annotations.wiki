@@ -1,4 +1,6 @@
-cDNA and protein sequence supported by ESTs
+The genomic sequence does not produce a start codon, however,  EST (ddv51i12.5) shows there should be a start codon as shown below.<br>
+
+Protein and cDNA sequence supported by ESTs
 <pre>
 >Protein
 MLSINNKLKNLKLSTVKNLYNKSSSISIILVNNNNNNNNNNNNNNNNNNNNNNNNNNFIS
