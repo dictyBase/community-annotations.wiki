@@ -17,7 +17,7 @@ EKQKQQPNDDENILRKKEVKNCN
 </pre>
 
 --pfey 18:00, 9 June 2010
-<br>
+==
 
 * '''F''' at position 540 this residue is missing in protein from genomic sequence
 * '''R''' at position 581 this residue changed from S to R
@@ -35,7 +35,7 @@ Genomic 540  RHKSAFQRGSWPILRAELNKDFNRIWKRNLGRDDRVLSSNSRVPRFPYLDESLISYLNGI  599
 Correct 541  RHKSAFQRGSWPILRAELNKDFNRIWKRNLGRDDRVLSSNRREPRFPYLDESLISYLNGI  600
 </pre>
 
---pfey 18:00, 16 March 2022
+--pfey 17:48, 16 March 2022
 
 = =
 return to [https://dictycr.org/gene/DDB_G0278193 DDB_G0278193 Gene Page]
