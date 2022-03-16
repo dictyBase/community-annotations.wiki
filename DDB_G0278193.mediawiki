@@ -1,4 +1,4 @@
-DDB_G0278193 protein sequence as derived from ESTs. Changed/added residues are in red. Genomic 1 nt insertions restore the correct sequence when those are deleted. The marked-up residues result from a genomic deletion and two substitutions.
+DDB_G0278193 protein sequence as derived from ESTs. Changed/added residues are listed below. Genomic 1 nt insertion restored the correct sequence. The listed residues result from a genomic deletion and two substitutions.
 
 <pre>
 MCGISVIINGIKILEPINKNGQNKDLKETITTSTSTPTPIAIGDYYTIKNDIESRLINRG
@@ -15,6 +15,11 @@ ELPYICDLSLPQGTGDKRILREVGRKLGLTESTKLIKKAIQFGSRSSKQLNKNVPARITQ
 KCGKDVFSFTTPIYDPLQDPGYEALQKQKLKQKMSLERKEKKNKEKSEKIEKKINFKNQQ
 EKQKQQPNDDENILRKKEVKNCN
 </pre>
+
+* '''F''' at position 540 this residue is missing in protein from genomic sequence
+* '''R''' at position 581 this residue changed from S to R
+* '''E''' at position 583 this residue changed from V to E
+
 <br>
 
 
