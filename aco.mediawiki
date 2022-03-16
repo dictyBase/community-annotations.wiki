@@ -1,0 +1,10 @@
+==External resources==
+
+
+* View annotations for [http://pir.georgetown.edu/cgi-bin/race/race_p.pl?sum=1&id=Q76NT9 UniProtKB Q76NT9]. Annotated by Anna Pape.<br> 
+
+
+
+
+= =
+return to [https://dictycr.org/gene/aco aco Gene Page]
