@@ -1,4 +1,4 @@
-This protein may be a highly diverged monomeric E2F [DDB_G0282499]
+This protein may be a highly diverged monomeric E2F [[DDB_G0282499]]
 
 Harry MacWilliams, February 2011
 
