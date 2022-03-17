@@ -1,4 +1,4 @@
-The genomic sequence does not produce a start codon (starting AGG..), however,  EST (ddv51i12.5) shows there should be a start codon as shown below.<br>
+The genomic sequence does not produce a start codon (starting AGG..), however,  EST (ddv51i12.5; DDB0028197) shows there should be a start codon as shown below.<br>
 
 Protein and cDNA sequence supported by ESTs
 <pre>
