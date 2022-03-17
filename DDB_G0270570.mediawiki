@@ -1,0 +1,14 @@
+DDB_G0270570  protein sequence as derived from reference AX4 sequence including the Glutamine 178, missing in the genomic sequence. The dictyBase genomic contains a premature stop codon.
+
+<pre>
+MTSNHIKKQIEDIKNLIKNNIDILINETYKNQQNECNSNLLEKEFIKINNQTYNKYETSY
+KEELIPFINEKDYIDTIEIINEFPAMARKQFYRYVKTVIGIHIGVLINILIKNYFHILNE
+KFENLGLVFKCEWIPKPIEKSNEKFIQQEITIFYPLLPLESFIAIDINTLGNDSADNEND
+AIMSS
+</pre>
+
+
+--pfey 11 May 2011
+
+= =
+return to [https://dictycr.org/gene/DDB_G0270570 DDB_G0270570 Gene Page]
