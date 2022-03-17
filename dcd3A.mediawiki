@@ -1,0 +1,10 @@
+==External resources==
+* Georgetown Bioinformatics graduate program 2009
+
+* View annotations for [http://pir.georgetown.edu/cgi-bin/race/race_p.pl?sum=1&id=Q6TMJ1 UniProtKB Q6TMJ1]. Annotated by Balsam Abdulhadi.<br> 
+
+
+
+
+= =
+return to [https://dictycr.org/gene/DDB_G0288359 dcd3A Gene Page]
