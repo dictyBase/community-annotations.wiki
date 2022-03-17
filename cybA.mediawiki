@@ -1,0 +1,10 @@
+==External resources==
+* Georgetown Bioinformatics graduate program 2009
+
+* View annotations for  [http://pir.georgetown.edu/cgi-bin/race/race_p.pl?sum=1&id=Q867X6 UniProtKB Q867X6]. Annotated by Xiaoyi Liu.<br> 
+
+
+
+
+= =
+return to [https://dictycr.org/gene/DDB_G0267460 cypA Gene Page]
