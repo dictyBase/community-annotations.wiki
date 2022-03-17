@@ -1,0 +1,10 @@
+==External resources==
+* Georgetown Bioinformatics graduate program 2009
+
+* View annotations for [http://pir.georgetown.edu/cgi-bin/race/race_p.pl?sum=1&id=Q8I7P3 UniProtKB Q8I7P3]. Annotated by Anna Pape.<br> 
+
+
+
+
+= =
+return to [https://dictycr.org/gene/DDB_G0267462 Dd5P4 Gene Page]
