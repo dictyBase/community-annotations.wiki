@@ -1,4 +1,4 @@
-Correct sequence from GenBank AY593970, confirmed by ESTs: 
+Correct protein sequence from GenBank AY593970, confirmed by ESTs: 
 
 <pre>
 >DDB0231102 |Protein| gene: cpnB-1
