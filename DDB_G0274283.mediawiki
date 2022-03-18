@@ -14,7 +14,7 @@ GKRRKFIIKYMSILHHIFLGWYSNSTVKKDKLH
 
 = =
 
-Stretch of Blast EST ddc11o21 3' (DDB0098833; reverse complement) with genomic dictyBase DNA sequence. Note around the alignment gap the '''tca''' codes for S and the genomic has '''tga''' a premature stop codon.
+Stretch of Blast EST ddc11o21 3' (DDB0098833; reverse complement) with genomic dictyBase DNA sequence. Note around the alignment gap the '''tca''' codes for S and the genomic has '''tga''', a premature stop codon.
 
 <pre>
 EST:     421  ggtgcaaatgttgttgttgtaccatcaaccactaccaccaccaccaccactactaccacc 480
