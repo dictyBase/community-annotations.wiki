@@ -1,0 +1,10 @@
+DDB G0278851 is similar to the rik1-associated factor raf1 of S. pombe.  Raf1 (as well as rik1) participates in the Clr4 methyltransferase complex (see Horn et al, Genes and Development 19, 1705-1714, 2005 [https://pubmed.ncbi.nlm.nih.gov/16024659 16024659]) which methylates H3K9, important in silencing centromeric and telomeric repeats.  It has recently been shown that these repeats are transcribed for a limited period during S-phase (Chen et al, Nature 451, 734-737 (2008); [https://pubmed.ncbi.nlm.nih.gov/18216783 18216783]), that this transcription is essential for RNA-interference mediated heterochromatin assembly, and that the repeats are transcriptionally repressed outside of S-phase.  
+
+DDB_G0278851 and a second member of the Clr4 complex, the methyl transferase clr4/suvA, are both overexpressed about threefold in a Dicty strain in which the retinoblastoma-like protein rblA has been disrupted.  Most genes associated with S-phase or mitosis are overexpressed in this strain. The activity of the clr4 complex is thus likely to be S-phase associated.
+
+All these observations are consistent with a model in which the silencing methylation is directly coordinated with replication.  
+
+Harry MacWilliams, September 2009
+
+= =
+return to [https://dictycr.org/gene/DDB_G0278851 DDB_G0278851 Gene Page]
