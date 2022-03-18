@@ -1,0 +1,27 @@
+DDB_G0274283 protein sequence as derived from unpublished AX4 reference and EST with the added S residue just before the longer T stretch; the genomic sequence has a stop codon instead of a S residue.
+
+<pre>
+MINSTDILVENNEAALFLNDGPEVQTYSEEVLNSLSHGIGLLLCIPAVFFLLSLARMKGS
+KWHVVSCTIYGITLMTMYFCSTLYHSVDIIHLQKYRNFFKDLDHCAIYMLIAGTYTPLTL
+INLVYNNLNHNNNNSSSSSNQPMINGGQQQQQQKIKTPIAKAVKIGWAMFVLIWAMCVLG
+VGSKLVLGANGVPDIISNSFYLLMGWVSVIGLKDLIKNLPQKGLKLLVSGGITYTGGVGF
+LIWETAPFNHAVWHLFVSAGTLFHYFCILESLLPSNLLKKDNEHNHHHNHHQQPHQIQNQ
+NQNLVNGANVVVVPSTTTTTTTTTTTTTTTTTVAVNKHHSVILEHLEFAEKQIHMKFFGK
+GKRRKFIIKYMSILHHIFLGWYSNSTVKKDKLH
+</pre>
+
+--rdodson 12 May 2011
+
+= =
+
+Stretch of Blast EST ddc11o21 3' (DDB0098833; reverse complement) with genomic dictyBase DNA sequence. Note around the alignment gap the tca codes for S and the genomic has tga a premature stop codon.
+
+<pre>
+EST:     421  ggtgcaaatgttgttgttgtaccatcaaccactaccaccaccaccaccactactaccacc 480
+              ||||||||||||||||||||||||| |||||||||||||||||||||||||||||||||| 
+Genomic: 919  ggtgcaaatgttgttgttgtaccatgaaccactaccaccaccaccaccactactaccacc 975
+</pre>
+
+-- pfey 18 March 2022
+= =
+return to [https://dictycr.org/gene/DDB_G0274283 DDB_G0274283 Gene Page]
