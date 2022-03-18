@@ -1,0 +1,11 @@
+DDB_G0274491 codes for a small protein with significant similarities to "L antigen" and ''pcc1''.  ''Pcc1'' is a gene identified in yeast, which is not essential; however, mutant cells grow very slowly.  Pcc1 appears to act by facilitating the recruitment of histone acetyltransferase (SAGA complex) and TBP to promoters (see Kisseleva-Romanova, ''EMBO Journal'' '''25''', 3576-3585, 2006; [https://pubmed.ncbi.nlm.nih.gov/16874308 16874308]).
+
+In conditional ''pcc1'' mutants at the restrictive temperature there is an increase of cells with G1 DNA content and a decrease of S-phase cells, suggesting that the ''pcc1'' product can be rate limiting for the G1/S transition.   There are also suggestions that the activity may be important in mitotic exit ([https://pubmed.ncbi.nlm.nih.gov/16874308 16874308]).  A human homologue of Pcc1 is the Cancer-Testis Antigen 1, also known as L antigen or CTAG1/NY-ESO1, which is strongly expressed in fetal testis, adult spermatogonia and premeiotic spermatocytes, and overexpressed in a wide variety of cancers (see Scanlan et al, Immunological Reviews 188, 22-32, 2002; [https://pubmed.ncbi.nlm.nih.gov/12445278 12445278]).  This suggests that in metazoans, as in yeast, the activity of this gene is important in cell cycle progression.
+
+DDB_G0274491 is fourfold overexpressed in a Dicty strain in which the retinoblastoma-like gene ''rblA'' has been disrupted (Doquang et al, in preparation).  Most genes associated with cell cycle progression are overexpressed in this strain.  This suggests that an activity similar to Pcc1/Cancer-Testis Antigen 1 may be important in ''Dictyostelium'' cell cycle progression, and that this aspect of cell cycle regulation is thus conserved in Dicty.
+
+Harry MacWilliams, September 2009
+
+  
+= =
+return to [https://dictycr.org/gene/DDB_G0274491 DDB_G0274491 Gene Page]
