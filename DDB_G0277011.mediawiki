@@ -1,0 +1,11 @@
+DDB_G0277011 is highly similar in an N-terminal domain to the '''Shaker''' voltage-gated potassium channel of vertebrates, and is the best hit in the Dicty genome when searched with the sequence of this channel. The channel is strongly expressed in several classes of neurons in adult animals, and appears to regulate neuronal excitability.  
+
+The channel is also expressed during embryonic development where it shows a correlation with proliferation (see Hallows and Tempel, ''Journal of Neuroscience'' '''15''', 5682-5691 (1998); [https://pubmed.ncbi.nlm.nih.gov/9671659 9671659]).  Older work shows clear correlation between expression and proliferation in cultured Schwann cells, and blockade of potassium conduction inhibits proliferation (reviewed in Hallows and Tempel).
+
+DDB_GO277011 is fourfold overexpressed in a Dicty strain in which the retinoblastoma-like gene ''rblA'' has been disrupted (Doquang et al, in preparation).  Most genes whose products have roles in S-phase or mitosis are overexpressed in this strain, and most of the overexpressed genes are identifiable with cell cycle progression.  This suggests that DDB_GO277011 could be a ''Dictyostelium'' proliferation regulator, and that the completely mysterious connection between potassium conductance and proliferation could be studied in ''Dictyostelium''.
+
+Harry MacWilliams, September 2009  
+
+ 
+= =
+return to [https://dictycr.org/gene/DDB_G0277011 DDB_G0277011 Gene Page]
