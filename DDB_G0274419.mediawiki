@@ -2,3 +2,6 @@ DDB_G0274419 appears to encode a DNA polymerase with closest affinities to pol I
 
 
 Harry MacWilliams, September 2009
+
+= =
+return to [https://dictycr.org/gene/DDB_G0274419 DDB_G0274419 Gene Page]
