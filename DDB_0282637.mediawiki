@@ -1,4 +1,4 @@
-The DDB_0282637 protein sequence as derived from EST and unpublished sequence; changed residues are shown below
+The DDB_0282637 protein sequence as derived from EST ddc51i07 (DDB0101442) and unpublished sequence; changed residues are shown below
 
 <pre>
 MEDCNNNNYEENENGAQFKLYNKDKEINNPQTKFDQNDLDYKLDYEFSLGFLIVGIFSWF
