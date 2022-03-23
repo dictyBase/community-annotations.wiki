@@ -26,4 +26,4 @@ curated  1    MKYLILLIFLLINSTFGNIQFSKYISNSGNDNNSCGSFTSPCRKTIGYSIQQIKSYEYNQ  60
 --pfey June 2022
 
 = =
-return to [http://dictycr.org/gene/DDB_G0281817 DDB_G0281817 Gene Page]
+return to [https://dictycr.org/gene/DDB_G0281817 DDB_G0281817 Gene Page]
