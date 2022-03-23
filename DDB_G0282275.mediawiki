@@ -1,0 +1,21 @@
+The DDB_G0282275 protein sequence as derived from unpublished sequence (private comm. Gareth Bloomfield); the additional and changed residues are shown below.
+
+<pre>
+MYLDRNNVKLSQQDLENFALFESVLKPVNDPKQKPEQYISSIESSGMPKKEVVMNKFRSS
+TTYEYVIENSPPPKIFVNNESKNENNNNNDNSNNNNKNNNNNYSTNTKPRSKSCPPAKEL
+PCNNCKRMSPIDLLEPCERCGNGCYCSEECQYENWISHRKSCRSVCKVVKMSRNNSF
+</pre>
+
+--pfey January 2011
+= =
+
+Alignment of the correct protein sequence on top and the missing residue at bottom is due to a stop codon; the additional changes have also been show to be due to incorrect genomic sequence.
+
+<pre>
+correct  121  PCNNCKRMSPIDLLEPCERCGNGCYCSEECQYENWISHRKSCRSVCKVVKMSRNNSF  177
+              PCNNCKRMSPIDLLEPCERCGNGCYCSEECQY NWISHRK C SVCKVVKMSRNNSF
+genomic  121  PCNNCKRMSPIDLLEPCERCGNGCYCSEECQY-NWISHRKNCKSVCKVVKMSRNNSF  176
+</pre>
+= =
+
+return to [https://dictycr.org/geneDDB_G0282275 DDB_G0282275 Gene Page]
