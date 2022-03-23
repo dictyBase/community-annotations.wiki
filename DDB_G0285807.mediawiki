@@ -1,0 +1,34 @@
+DDB_G0285807 protein sequence as derived from ESTs including the Threonine 125 shown below
+
+<pre>
+MEYKIKLFLSFLIIRSIFGEEVRQLSFLNGNCDGIPYATYANTLCYPDTFAIVNESTIKL
+RNSNGLQDCKVDTTNYNEQQQSGDIHNLYQCTVLSDSYENSISENYDTIIDKKTIINNDD
+DSSSTSSSYEIPSFSYLFTYTKSRLPLMVNGYCNQIKLYNCENYQIYSFKNDSCFSNTDS
+FSSYSYYKQMCRGDSILTFKCEECSSNSLETCILDNTEPSNLSECPNIKYTTIEKLLKEI
+KNNNK
+</pre>
+
+--pfey October 2009
+
+= =
+
+Alignment of EST with genomic DNA; several ESTs show the 1 nt deletion in the genomic sequence
+
+<pre>
+EST:    241 attaataatgatgatgattcatcatcaacatcatcatcatatgaaattccatcattttca 300
+            ||||||||||||||||||||||||||| |||||||||||||||||||||||||||||||| 
+Genomic 446 attaataatgatgatgattcatcatca-catcatcatcatatgaaattccatcattttca 504
+</pre>
+
+Alignment of protein sequence derived from ESTs on top with the T residue at position 125; protein from genomic with 2 nt deletion to stay in frame, at the bottom
+
+<pre>
+Correct  121  DSSSTSSSYEIPSFSYLFTYTKSRLPLMVNGYCNQIKLYNCENYQIYSFKNDSCFSNTDS  180
+              DSSS SSSYEIPSFSYLFTYTKSRLPLMVNGYCNQIKLYNCENYQIYSFKNDSCFSNTDS
+Genomic  121  DSSS-SSSYEIPSFSYLFTYTKSRLPLMVNGYCNQIKLYNCENYQIYSFKNDSCFSNTDS  179
+</pre>
+
+--pfey March 2022
+= =
+
+return to [https://dictycr.org/gene/DDB_G0285807 DDB_G0285807 Gene Page]
