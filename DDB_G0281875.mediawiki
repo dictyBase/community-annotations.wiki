@@ -1,0 +1,22 @@
+DDB_G0281875  protein sequence as derived from ESTs including the Arginine 146 shown below. The genomic sequence contains a stop codon instead of an Arg codon.
+
+<pre>
+MSDDEKKFRSKLYTKTGDKGTSALYNGERRPKNDTFFHSLGSIDELSACIGVALEYCLID
+KNGLEPYLERIVGVMLDIGACIATPLDNSQEKHIKKTKLDDRKYVETLERWIDTIDSQLP
+PLKFFIIPCNVGLASSHLHVARSVCRRAEREIVGLIKFSLVPEVVGIFINRLSDFLFAAA
+RFAAMKSGKDEAYWTSKGVTFDDI
+</pre>
+
+--pfey May 2011
+= =
+
+Alignment of the correct protein sequence on top with the R residue at position 146; the curated sequence at the bottom has an artificial gap instead to stay in frame.
+<pre>
+correct  121  PLKFFIIPCNVGLASSHLHVARSVCRRAEREIVGLIKFSLVPEVVGIFINRLSDFLFAAA  180
+              PLKFFIIPCNVGLASSHLHVARSVC RAEREIVGLIKFSLVPEVVGIFINRLSDFLFAAA
+curated  121  PLKFFIIPCNVGLASSHLHVARSVC-RAEREIVGLIKFSLVPEVVGIFINRLSDFLFAAA  179
+</pre>
+
+--pfey March 2022
+= =
+return to [https://dictycr.org/gene/DDB_G0281875 DDB_G0281875 Gene Page]
