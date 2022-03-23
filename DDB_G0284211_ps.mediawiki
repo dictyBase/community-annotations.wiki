@@ -1,0 +1,6 @@
+probably a recent pseudogene of the short-chain dehydrogenase family including DDB_G0284209. The coding sequence share high level of homology with DDB_G0284209 before and after the stop codon, resulting in a truncated and probably non functional protein if that gene is still transcribed.
+
+Christophe Anjard May 2007
+
+= =
+return to [https://dictycr.org/gene/DDB_G0284211 DDB_G0284211_ps Gene Page]
