@@ -1,0 +1,10 @@
+DDB_G0284195 is highly similar in the upstream half to cofactor of BRAC1, also known as COBRA1, which in mammals participates in a four-protein complex called NELF (negative elongation factor).  NELF negatively regulates steroid-hormone induced gene regulation.  Candidates for other components of the NELF complex are found in Dicty; DDB_G0268678 is a clear NELF C/D subunit; DDB_G0286295 is a possible NELF A subunit; DDB_G0276985 is a possible NELF RDBP subunit.  Recent work shows that NELF participates in 3' end processing of histone mRNAs in association with the SLBP; see Narita et al, Mol. Cell 26, 349-365 (2007), [https://pubmed.ncbi.nlm.nih.gov/17499042 17499042].  
+
+DDB G0284195 is strongly (12-fold) overexpressed in a Dicty strain in which the retinoblastoma-like gene rblA has been disrupted (Doquang et al, in preparation).  Most genes with known roles in S-phase or mitosis are overexpressed in this strain.  Several other proteins involved in histone mRNA processing are upregulated in the rblA disruptant; these include DDB_G0288225 (histone stem loop binding protein), DDB_G0277383 (similar to histone stem-loop binding protein) and eriA.
+
+It is thus plausible that DDB_G0284195/COBRA1 is involved in histone mRNA processing in Dictyostelium.
+
+Harry MacWilliams, November 2009 
+
+= =
+return to [https://dictycr.org/gene/DDB_G0284195 DDB_G0284195 Gene Page]
