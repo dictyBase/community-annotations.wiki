@@ -1,4 +1,4 @@
-DDB_G0281875  protein sequence as derived from ESTs including the Arginine 146 shown below. The genomic sequence contains a stop codon instead of an Arg codon.
+DDB_G0281875  protein sequence as derived from ESTs including the Arginine 146 shown below. The genomic sequence contains a stop codon (TGA) instead of an Arg codon (AGA).
 
 <pre>
 MSDDEKKFRSKLYTKTGDKGTSALYNGERRPKNDTFFHSLGSIDELSACIGVALEYCLID
