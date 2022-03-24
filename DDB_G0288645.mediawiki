@@ -1,4 +1,4 @@
-DDB_G0288645 protein sequence as derived from unpublished AX4 sequence by Gareth Bloomfield; The three changed residues in comparison to the curated model are shown below.
+DDB_G0288645 protein sequence as derived from unpublished AX4 sequence by Gareth Bloomfield; The two changed residues in comparison to the curated model are shown below.
 
 <pre>
 MVVNFTFVRHGETDFNKNGILQGHLNIPLNNKGRHQAISAGERLSRGNMPINLIISSDLD
@@ -15,4 +15,14 @@ EDEEINN
 
 --pfey January 2011
 = =
+
+<pre>
+Query  1    MVVNFTFVRHGETDFNKNGILQGHLNIPLNNKGRHQAISAGERLSRGNMPINLIISSDLD  60
+             VVNFTF RHGETDFNKNGILQGHLNIPLNNKGRHQAISAGERLSRGNMPINLIISSDLD
+Sbjct  1    RVVNFTFGRHGETDFNKNGILQGHLNIPLNNKGRHQAISAGERLSRGNMPINLIISSDLD  60
+</pre>
+
+--pfey March 2022
+= =
+
 return to [https://dictycr.org/gene/DDB_G0288645 DDB_G0288645 Gene Page]
