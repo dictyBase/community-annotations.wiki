@@ -1,4 +1,4 @@
-DDB_G0286539 is similar (first blast hit, both ways) to metazoan p53 binding protein.  The homology is mostly within the BRCT domain, but several additional small islands of homology are recognized by Blast2Sequences, scattered along most of the length of the molecules.  p53 binding protein, aka 53BP1, is thought to mediate between sensors of double strand breaks and effectors of repair processes, cell cycle arrest and apoptosis (see Fitzgerald et al, Biochemical Society Transactions 37, 897-904 (2009). 
+DDB_G0286539 is similar (first blast hit, both ways) to metazoan p53 binding protein.  The homology is mostly within the BRCT domain, but several additional small islands of homology are recognized by Blast2Sequences, scattered along most of the length of the molecules.  p53 binding protein, aka 53BP1, is thought to mediate between sensors of double strand breaks and effectors of repair processes, cell cycle arrest and apoptosis (see Fitzgerald et al, Biochemical Society Transactions 37, 897-904 (2009), [https://pubmed.ncbi.nlm.nih.gov/19614615 19614615]. 
 
 The Dicty gene is overexpressed fourfold in a Dicty strain in which the retinoblastoma-like gene rblA has been disrupted.  Most genes whose products have roles in cell cycle progression are overexpressed in this strain; this includes a number of genes for replication-coupled DNA repair (Doquang et al, in preparation), and more specifically five other genes with putative functions in double-strand break repair (mre11, xrcc4, lig4, PNKP, DDB_G0293866, DDB_G0286539). The overexpression factors all lie between 3 and 7. The developmental time course of DDB_G0286539 expression (courtesy of dictyExpress-mRNA seq) is similar to that of many DNA repair genes.  
 
@@ -9,4 +9,4 @@ No p53 gene has been identified in Dicty.  It appears, however, that at least so
 Harry MacWilliams, December 2009
   
 = =
-return to [http://dictybase.org/db/cgi-bin/gene_page.pl?primary_id=DDB_G0286539 DDB_G0286539 Gene Page]
+return to [https://dictycr.org/gene/DDB_G0286539 DDB_G0286539 Gene Page]
