@@ -18,7 +18,7 @@ Yue et al (2008)  Downregulation of Dkk3 activatates beta-catenin/TCF-4 signalin
 
  
 June 9, 2008
-Harry K. MacWilliams
+Harry MacWilliams
 
 = =
 return to [https://dictycr.org/gene/DDB_G0289497 DDB_G0289497 Gene Page]
