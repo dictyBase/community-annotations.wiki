@@ -1,4 +1,4 @@
-DDB_G0289539  protein sequence as derived from EST dda28e13 in the N-terminal part, added and changed residues marked in red
+DDB_G0289539 protein sequence as derived from EST dda28e13 (DDB0142574) in the N-terminal part, added and changed residues are shown below
 
 <pre>
 MNRIPSLKLFNRALKFKDRTSIINYPNNNTQRYTYNDLLNESQSIANILNFKKKDLEQQR
@@ -17,7 +17,13 @@ FS
 --pfey May 2011
 = =
 
-Alignment of protein derived from EST
+Alignment of protein derived from EST on top; the 5' sequence is very diverse and the genomic sequence has no ATG
+
+<pre>
+Query  14   MNRIPSLKLFNRALKFKDRTSIINYPNNNTQRYTYNDLLNESQSIANILNFKKKDLEQQR 60
+                PSL      LKFKDRTS INYPNNNTQRY Y D  NESQSIANILNFKKKDLEQQR
+Sbjct  1    GKKTPSLNFLKKPLKFKDRTSFINYPNNNTQRYPYRDFFNESQSIANILNFKKKDLEQQR 60
+</pre>
 
 
 = =
