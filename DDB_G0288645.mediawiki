@@ -16,6 +16,7 @@ EDEEINN
 --pfey January 2011
 = =
 
+Alignment of the corrected protein sequence containing the Met residue on top and the protein derived from genomic sequence below.
 <pre>
 Query  1    MVVNFTFVRHGETDFNKNGILQGHLNIPLNNKGRHQAISAGERLSRGNMPINLIISSDLD  60
              VVNFTF RHGETDFNKNGILQGHLNIPLNNKGRHQAISAGERLSRGNMPINLIISSDLD
