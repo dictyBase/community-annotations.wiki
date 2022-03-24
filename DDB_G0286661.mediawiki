@@ -1,0 +1,12 @@
+DDB G0286661 is weakly similar to the histone chaperone, chromatin-assembly factor caf1.  DDB G0286661 and another caf1-related gene,  DDB_G0269800, are overexpressed in the Dicty rblA-null (fourfold and sevenfold respectively).  Most genes associated with cell cycle progression are overexpressed in this strain.  In addition, DDB_G0269800 has a PIP (PCNA_interacting) domain, as does human caf1.  
+
+<pre>
+D purpureum:   QPKLTQFF
+D discoideum:  QKKLTSFF
+</pre>
+
+These observations support the idea that DDB_G0269800 is actually involved in replication-coupled chromatin assembly.
+
+Harry MacWilliams, September 2009
+= =
+return to [https://dictycr.org/gene/DDB_G0286661 DDB_G0286661 Gene Page]
