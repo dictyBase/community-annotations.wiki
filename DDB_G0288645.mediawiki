@@ -1,4 +1,4 @@
-DDB_G0288645 protein sequence as derived from unpublished AX4 sequence by Gareth Bloomfield; The two changed residues in comparison to the curated model are shown below.
+DDB_G0288645 protein sequence as derived from unpublished AX4 sequence by Gareth Bloomfield and supported by D. purpureum ortholog; The two changed residues in comparison to the curated model are shown below.
 
 <pre>
 MVVNFTFVRHGETDFNKNGILQGHLNIPLNNKGRHQAISAGERLSRGNMPINLIISSDLD
