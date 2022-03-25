@@ -1,0 +1,8 @@
+DDB G0290799 is highly conserved throughout the eukaryotes.  It contains a YjeF domain, which in other systems has been implicated in the regulation of RNA stability, specifically of genes involved in eukaryotic cell cycle regulation (see Anantharaman and Aravind, BMC Genomics 5:45 (2004), [https://pubmed.ncbi.nlm.nih.gov/15257761 15257761]).  A budding yeast homolog, YKL151C, is expressed at M/G1 after temperature-sensitive cdc28 synchronization [http://genome-www.stanford.edu/cgi-bin/cellcycle/drawCCquery.pl].  
+
+DDB G0290799 is 8-fold overexpressed in a Dicty strain lacking the retinoblastoma-like gene rblA (Doquang et al, in preparation).  Most genes whose products are necessary for DNA replication, centrosome duplication and mitosis are overexpressed by similar factors in this strain.  This supports the idea that DDB G0290799 is involved in Dicty cell cycle progression.
+
+Harry MacWilliams, May 2009
+
+= =
+return to [https://dictycr.org/gene/DDB_G0290799 DDB_G0290799 Gene Page]
