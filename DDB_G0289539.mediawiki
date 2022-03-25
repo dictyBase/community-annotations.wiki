@@ -17,13 +17,22 @@ FS
 --pfey May 2011
 = =
 
-Alignment of protein derived from EST on top; the 5' sequence is very diverse and the genomic sequence has no ATG
+Alignment of protein derived from EST on top; because the 5' sequence and resulting N-terminal residues are very diverse and the genomic sequence has no ATG, the curated model starts with the conserved residues LKF.
 
 <pre>
-Query  14   MNRIPSLKLFNRALKFKDRTSIINYPNNNTQRYTYNDLLNESQSIANILNFKKKDLEQQR 60
-                PSL      LKFKDRTS INYPNNNTQRY Y D  NESQSIANILNFKKKDLEQQR
-Sbjct  1    GKKTPSLNFLKKPLKFKDRTSFINYPNNNTQRYPYRDFFNESQSIANILNFKKKDLEQQR 60
+Correct  14   MNRIPSLKLFNRALKFKDRTSIINYPNNNTQRYTYNDLLNESQSIANILNFKKKDLEQQR 60
+                  PSL      LKFKDRTS INYPNNNTQRY Y D  NESQSIANILNFKKKDLEQQR
+Genomic  1    GKKTPSLNFLKKPLKFKDRTSFINYPNNNTQRYPYRDFFNESQSIANILNFKKKDLEQQR 60
 </pre>
+
+Alignment of N-terminal region with corrected protein on top and D. purpureum ortholog at bottom.
+
+<pre>
+Dd: 1   MNRIPSLKLFNRALKFKDRTSIINYPNNNTQRYTYNDLLNESQSIANILNFKKKDLEQQR 60
+        M+R+PSL+LF  ALK+K+R +I+NYP+NNTQR+TYNDLLNES +I+N + FKK DLEQ R 
+Dp: 1   MHRLPSLQLFQNALKYKNRIAIVNYPHNNTQRFTYNDLLNESAAISNQITFKKDDLEQDR 60
+</pre>
+
 
 
 = =
