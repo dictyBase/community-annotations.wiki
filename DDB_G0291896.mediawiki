@@ -1,0 +1,12 @@
+DDB_G0291896 is similar (first blast hit, both ways) to the N1/N2 protein of ''Xenopus'', in humans known as NASP (nuclear autoantigenic sperm protein), a histone chaperone found in all dividing cells and implicated in chromatin assembly (see Wang et al, NAR '''36''', 5763-5772 (2008), [https://pubmed.ncbi.nlm.nih.gov/18782834 18782834]).  NASP is required for cell cycle progression and is upregulated in a variety of cancers (see Alekseev et al, Reproductive Biology and Endocrinology '''7''', 45 (2009), [https://pubmed.ncbi.nlm.nih.gov/19439102 19439102]).  
+
+DDB_G0291896 is overexpressed threefold in a Dicty strain in which the retinoblastoma-like protein ''rblA'' has been disrupted.  Most genes with functions in cell cycle progression are overexpressed in this strain, and most overexpressed genes have identifiable cell cycle functions (Doquang ''et al.'',  in preparation); these include other genes involved in chromatin assembly such as chromatin assembly factor 1 subunits A, B and p55 (DDB_G0287815, DDB_G0269800 and ''rbbD'', respectively) and the histone chaperone ''asf1''.
+
+It appears plausible that DDB_G0291896 has a cell cycle function in Dicty, perhaps as a histone chaperone.
+
+Harry MacWilliams, December 2009
+
+
+
+= =
+return to [https://dictybase.org/gene/DDB_G0291896 DDB_G0291896 Gene Page]
