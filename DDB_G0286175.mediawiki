@@ -1,5 +1,5 @@
 ===Protein sequence derived at C-terminal region from RNAseq and AX4 reference sequence===
-The Met residue has been created by a 3 nt artificial gap; changed residues changed from the curated model-derived protein sequence are residue 12 (R) and residue 30 (H) and shown below.
+The Met residue has been created by a 3 nt artificial gap; changed residues from the curated model-derived protein sequence are residue 12 (R) and residue 30 (H) and shown below.
 
 <pre>
 MDLTPTYSPTLRPMLSQQYQTVPPFIIPPHDPNSPSPLSSPSLLSLHQIQMHHQQQLQLL
