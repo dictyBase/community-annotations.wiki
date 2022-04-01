@@ -51,7 +51,7 @@ Genome:   353 IFKWGYPMDPINELHWCVMCPPIKSTHI-ENDFQSIQTPKSWFIKVVFRKPHNSLFQLSI 411
 H. album: 303 LFRWGYPMDPIEQLQLCVMYPPLASIHVLENQLENIQT-KSWFIKAVFRKSHGSLFQLSL 361
 </pre>
 
-In the alignments of two other Dictyostelids, one phylogenetic near and the other more distant, both have the conserved L residue in place where the genomic D. discoideum sequence seems to have a 1 nt deletion. The codon had to taken out by adding an artifial gap to stay in frame.
+In the alignments of two other Dictyostelids, one phylogenetic near and the other more distant, both have the conserved L residue in place where the genomic D. discoideum sequence seems to have a 1 nt deletion. The codon had to be deleted by adding an artifial 2 nt gap to stay in frame.
 
 --pfey April 2022
 
