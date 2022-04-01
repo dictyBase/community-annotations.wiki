@@ -1,4 +1,4 @@
-DDB_G0292124 protein sequence as derived from sequence similarity and AX4 reference sequence (Gareth Bloomfield private communication) including the Leucine 381, shown below
+DDB_G0292124 protein sequence as derived from sequence similarity including the Leucine 381, shown below
 
 <pre>
 MVRINKYKHKHDGTDEFFEITDYTQASSWENLIAKLEEVISSSCENRKSSFDHSFQFNNT
