@@ -30,7 +30,7 @@ NQPTIE
 -- pfey May 2011
 = =
 
-Alignment of genomic cDNA sequence on top and correct AX4 reference and EST sequence at the bottom.
+Alignment of genomic sequence on top and correct AX4 reference and EST sequence at the bottom.
 
 <pre>
 genomic  181   TTAATATATTGGTATGTTTTGGAAGATATTTATAATTTAAAAAAAATATTAAAAAATTAT  240
