@@ -1,4 +1,4 @@
-DDB_G0293164  protein sequence as derived from EST SSA713 with the missing Y 3 residue and all changed residues shown below.
+DDB_G0293164  protein sequence as derived from EST SSA713 (DDB0297897) with the missing Y 3 residue and all changed residues shown below.
 
 
 <pre>
