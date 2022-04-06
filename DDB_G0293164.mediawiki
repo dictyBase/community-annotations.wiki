@@ -1,0 +1,47 @@
+DDB_G0293164  protein sequence as derived from EST SSA713 with the missing Y 3 residue and all changed residues shown below.
+
+
+<pre>
+MIYKKWIILVFLINCFLFVQSLDKKGIYKDNRDSGKSLVLDGKSDYLSSSIIIGFDTFNV
+IIDTTLNYLIVAERKCDGCTQYPPYYRESQVFENIQCDSPACHSIGNTCDKPNKYDPPTC
+GYETKLQQYGANIKTILYRDIISIDDFKNIPVIISAIYEQRNGLSLNSAILGVGPSCSTC
+PPSPLQSLLYTLKKPYIFGISLDKNYFGGISIGKIDPLLYTGVINYTTMSKRDGVYSVSP
+IFIGSHWNDQIYNSTRNDIKRFIISSSSSLSYIPTSPYKQLKQFIKSAGCKSGDLDFCSK
+IDSLFNSCINSSQISISRFPDIDLYFEKGFILTIPPKIYFHSISRNNQVFICMGILESTD
+TNAILGINLMRELYTVFDNEKTLIGFSRK
+</pre>
+
+
+--pfey May 2011
+
+= =
+
+Alignment of EST SSA713 sequence on top and genomic sequence at bottom; the first ATG in the top line is the initiation codon; note the stop codon in the genomic sequence (bottom) in the 3rd codon after the initiation ATG.
+
+<pre>
+correct  12   AAAATATAAAAAAAATTAAAAAAAAAAAAATGATTTATAAAAAGTGGATAATTTTAGTAT  71
+              |||||||||||||| |||||||||||||||||||||| |||||| ||  | |||  | ||
+genomic  1    AAAATATAAAAAAATTTAAAAAAAAAAAAATGATTTAAAAAAAGGGGGAATTTTGGGGAT  60
+
+correct  72   TTTTAATAAATTGTTTTTTATTTGTTCAAAGTTTGGATAAAAAAGGGATTT  122
+              |||||| |||||||||||| ||||||||||||||||| ||||||||| |||
+genomic  61   TTTTAAAAAATTGTTTTTTTTTTGTTCAAAGTTTGGAAAAAAAAGGGGTTT  111
+</pre>
+
+Alignment of the N-terminal protein sequence with the correct sequence derived from EST SSA713 on top and protein from genomic DNA at the bottom; note the asterisk in the 3rd position and the missing Y residue in the genomic derived sequence, as there is a stop codon in the genomic sequence and an artificial gap in the curated model keeps the sequence in frame.
+
+<pre>
+Query  1    MIYKKWIILVFLINCFLFVQSLDKKGIYKDNRDSGKSLVLDGKSDYLSSSIIIGFDTFNV  60
+            MI KK     FL NCF FVQSL+KKGIYKDNRDSGKSLVLDGKSDYLSSSIIIGFDTFNV
+Sbjct  1    MI*KKGEFWGFLKNCFFFVQSLEKKGIYKDNRDSGKSLVLDGKSDYLSSSIIIGFDTFNV  59
+
+Query  61   IIDTTLNYLIVAERKCDGCTQYPPYYRESQVFENIQCDSPACHSIGNTCDKPNKYDPPTC  120
+            IIDTTLNYLIVAERKCDGCTQYPPYYRESQVFENIQCDSPACHSIGNTCDKPNKYDPPTC
+Sbjct  60   IIDTTLNYLIVAERKCDGCTQYPPYYRESQVFENIQCDSPACHSIGNTCDKPNKYDPPTC  119
+</pre>
+
+--pfey April 2022
+
+
+= =
+return to [https://dictycr.org/gene/DDB_G0293164 DDB_G0293164 Gene Page]
