@@ -1,0 +1,11 @@
+==External resources==
+
+* Georgetown Bioinformatics graduate program 2009
+* View annotations for  [http://pir.georgetown.edu/cgi-bin/race/race_p.pl?sum=1&id=O21034 UniProtKB O21034]. Annotated by Han Chung Lee.<br> 
+
+
+
+
+
+= =
+return to [https://dictycr.org/gene/DDB_G0294064 DidioMp30 Gene Page]
