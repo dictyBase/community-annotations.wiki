@@ -45,7 +45,8 @@ TTTAAAAAGGTTTGGAATACTTTATTTAATTAA
 </pre>
 
 
-Contributed by Kei Inoue OCT-2008, pfey April 2022
+Contributed by Kei Inoue OCT-2008
+--pfey April 2022
 
 = =
 return to [https://dictycr.org/gene/DDB_G0293832 DDB_G0293832 Gene Page]
