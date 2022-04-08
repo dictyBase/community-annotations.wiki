@@ -1,0 +1,83 @@
+Th correct protein sequence based on several EST sequences, e.g. VSF439 (DDB0020335), VSJ446 (DDB0015635), ddv44m12 (DDB0030439), and  VSA237 DDB0024192. 
+
+<pre>
+MKKTLLIILILISIIFINNCIAGTCGNGCLNGGTCNSNNQCTCTNQWTGNDCSTKKIQVY
+SIFPSYTDGGEVIFYGWFTANSPISILIGSQTCTPTLVTTDQIKCNIGAGNGVKDISITQ
+AGYTWFSPNSYEYVIRPTTPANCPTNCSNRGYCGAGRCVCDFGYWGDNCQLGNGYQ
+</pre>
+
+Pascale Gaudet January 2009
+
+= =
+DDB_G0295779 cDNA sequence derived from ESTs listed above.
+
+<pre>
+atgaagaaaactcttttaataattttaattttaatttctataatttttataaataattgt
+attgcaggaacatgtggaaatggctgtttaaatggtggtacctgtaattcaaataaccaa
+tgtacatgcactaatcaatggactggaaatgattgctcaactaaaaaaatccaagtttat
+tcaattttcccatcatacactgacggtggtgaagtgattttctatggttggttcacagca
+aattctccaatttctatcttaattggaagtcaaacttgtactccaacccttgttactact
+gatcaaattaaatgtaatattggtgctggtaatggtgtaaaggatatttcaatcactcaa
+gctggttatacttggttttctccaaactcctatgaatatgttattagaccaaccactcct
+gcaaattgtccaacaaattgctcaaatagaggttattgtggtgctggtcgttgtgtttgt
+gactttggttattggggtgacaattgtcaacttggaaatggttatcaataa
+</pre>
+
+The 1 nt deletion in the genomic sequence; correct cDNA on top and genomic DNA at bottom showing 1 nt deletion (a) and resulting frame shift, which has been prevented by adding a 2nt gap in the curated model to stay in frame.
+
+<pre>
+correct cDNA: 301  gatcaaattaaatgtaatattggtgctggtaatggtgtaaaggatatttcaatcactcaa 360
+                   |||||||||||||||||||||||||||||| ||||||||||||||||||||||||||||| 
+genomic       1301 gatcaaattaaatgtaatattggtgctggt-atggtgtaaaggatatttcaatcactcaa 1359
+</pre>
+
+Alignment of correct cDNA shown above and cDNA from curated model at bottom; note a mismatch after the start codon and the missing codon in the curated model cDNA
+
+<pre>
+correct  1    ATGAAGAAAACTCTTTTAATAATTTTAATTTTAATTTCTATAATTTTTATAAATAATTGT  60
+              ||||| ||||||||||||||||||||||||||||||||||||||||||||||||||||||
+genomic  1    ATGAAAAAAACTCTTTTAATAATTTTAATTTTAATTTCTATAATTTTTATAAATAATTGT  60
+
+correct  61   ATTGCAGGAACATGTGGAAATGGCTGTTTAAATGGTGGTACCTGTAATTCAAATAACCAA  120
+              ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+genomic  61   ATTGCAGGAACATGTGGAAATGGCTGTTTAAATGGTGGTACCTGTAATTCAAATAACCAA  120
+
+correct  121  TGTACATGCACTAATCAATGGACTGGAAATGATTGCTCAACTAAAAAAATCCAAGTTTAT  180
+              ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+genomic  121  TGTACATGCACTAATCAATGGACTGGAAATGATTGCTCAACTAAAAAAATCCAAGTTTAT  180
+
+correct  181  TCAATTTTCCCATCATACACTGACGGTGGTGAAGTGATTTTCTATGGTTGGTTCACAGCA  240
+              ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+genomic  181  TCAATTTTCCCATCATACACTGACGGTGGTGAAGTGATTTTCTATGGTTGGTTCACAGCA  240
+
+correct  241  AATTCTCCAATTTCTATCTTAATTGGAAGTCAAACTTGTACTCCAACCCTTGTTACTACT  300
+              ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+genomic  241  AATTCTCCAATTTCTATCTTAATTGGAAGTCAAACTTGTACTCCAACCCTTGTTACTACT  300
+
+correct  301  GATCAAATTAAATGTAATATTGGTGCTGGTAATGGTGTAAAGGATATTTCAATCACTCAA  360
+              ||||||||||||||||||||||||||||   |||||||||||||||||||||||||||||
+genomic  301  GATCAAATTAAATGTAATATTGGTGCTG---ATGGTGTAAAGGATATTTCAATCACTCAA  357
+</pre>
+
+= =
+
+Protein Alignment with correct sequence on top and protein from curated model based on genomic sequence at bottom.
+
+<pre>
+correct  1    MKKTLLIILILISIIFINNCIAGTCGNGCLNGGTCNSNNQCTCTNQWTGNDCSTKKIQVY  60
+              MKKTLLIILILISIIFINNCIAGTCGNGCLNGGTCNSNNQCTCTNQWTGNDCSTKKIQVY
+genomic  1    MKKTLLIILILISIIFINNCIAGTCGNGCLNGGTCNSNNQCTCTNQWTGNDCSTKKIQVY  60
+
+correct  61   SIFPSYTDGGEVIFYGWFTANSPISILIGSQTCTPTLVTTDQIKCNIGAGNGVKDISITQ  120
+              SIFPSYTDGGEVIFYGWFTANSPISILIGSQTCTPTLVTTDQIKCNIGA +GVKDISITQ
+genomic  61   SIFPSYTDGGEVIFYGWFTANSPISILIGSQTCTPTLVTTDQIKCNIGA-DGVKDISITQ  119
+
+correct  121  AGYTWFSPNSYEYVIRPTTPANCPTNCSNRGYCGAGRCVCDFGYWGDNCQLGNGYQ  176
+              AGYTWFSPNSYEYVIRPTTPANCPTNCSNRGYCGAGRCVCDFGYWGDNCQLGNGYQ
+genomic  120  AGYTWFSPNSYEYVIRPTTPANCPTNCSNRGYCGAGRCVCDFGYWGDNCQLGNGYQ  175
+</pre>
+
+--pfey April 2022
+
+= =
+return to [https://dictycr.org/gene/DDB_G0295779 DDB_G0295779 Gene Page]
