@@ -17,7 +17,7 @@ FS
 --pfey May 2011
 = =
 
-Alignment of protein derived from EST on top; because the 5' sequence and resulting N-terminal residues are very diverse and the genomic sequence has no ATG, the curated model starts with the conserved residues LKF.
+Alignment of protein derived from EST on top; because the 5' sequence and resulting N-terminal residues are very diverse and the genomic sequence has no ATG, the curated model in the database starts with the matching residues LKFK.
 
 <pre>
 Correct  1    MNRIPSLKLFNRALKFKDRTSIINYPNNNTQRYTYNDLLNESQSIANILNFKKKDLEQQR 60
@@ -33,7 +33,7 @@ Dd: 1   MNRIPSLKLFNRALKFKDRTSIINYPNNNTQRYTYNDLLNESQSIANILNFKKKDLEQQR 60
 Dp: 1   MHRLPSLQLFQNALKYKNRIAIVNYPHNNTQRFTYNDLLNESAAISNQITFKKDDLEQDR 60
 </pre>
 
-
+--pfey April 2022
 
 = =
 return to [https://dictycr.org/gene/DB_G0289539 DDB_G0289539 Gene Page]
