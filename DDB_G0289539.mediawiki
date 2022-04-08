@@ -20,7 +20,7 @@ FS
 Alignment of protein derived from EST on top; because the 5' sequence and resulting N-terminal residues are very diverse and the genomic sequence has no ATG, the curated model starts with the conserved residues LKF.
 
 <pre>
-Correct  14   MNRIPSLKLFNRALKFKDRTSIINYPNNNTQRYTYNDLLNESQSIANILNFKKKDLEQQR 60
+Correct  1    MNRIPSLKLFNRALKFKDRTSIINYPNNNTQRYTYNDLLNESQSIANILNFKKKDLEQQR 60
                   PSL      LKFKDRTS INYPNNNTQRY Y D  NESQSIANILNFKKKDLEQQR
 Genomic  1    GKKTPSLNFLKKPLKFKDRTSFINYPNNNTQRYPYRDFFNESQSIANILNFKKKDLEQQR 60
 </pre>
