@@ -44,7 +44,7 @@ In bold is the current coding sequence with the missing A nt; to render the sequ
 
 '''AGTTTATATGTCAACAAAAAGAGT'''AAGTTTATTTTAATTATTTTTAA
 
-This is the correct sequence and splice site from GenBank AB082542
+This is the correct bold coding sequence and splice site from GenBank AB082542.
 
 '''AGTTTATATGTACAACAAAAAGA'''GTAAGTTTATTTTAATTATTTTTAA
 
