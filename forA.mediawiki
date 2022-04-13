@@ -29,7 +29,7 @@ RRRARKTDQDSTIEPIDL
 
 = =
 
-Alignment of dictyBase genomic DNA on top, and the correct cDNA from GenBank AB082542 in the strangest below. Note the deletion of an A nucleotide in the genomic sequence which leads to a frame shift until the splice acceptor site AGA, which could not be used in the curated model to be in frame again after the 3rd intron. 
+Alignment of dictyBase genomic DNA on top, and the correct cDNA from GenBank AB082542 in the strangest below. Note the deletion of an A nucleotide in the genomic sequence which leads to a frame shift until the splice donor site GT..., which could not be used in the curated model to be in frame again after the 3rd intron (see below). 
 <pre>
 genomic  992   AAAAACATAAGTGTAGCCTTACGTTCCCGTGGTTTAGATTGGATTCACCAATTTCATAAA  1051
                ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
@@ -40,6 +40,12 @@ genomic  1052  TTAGGTGCTACTACTCGTTTAGTTGAATTATTAAGTTTATATGT-CAACAAAAAGA  1106
 correct  796   TTAGGTGCTACTACTCGTTTAGTTGAATTATTAAGTTTATATGTACAACAAAAAGA  851
 </pre>
 
+In bold is the current coding sequence with the missing A nt; to render the sequence in frame after the genomic deletion the splice donor is not GTTTTA but TTTATT.
+
+'''AGTTGAATTATTAAGTTTATATGTCAACAAAAAGAGTAAG'''TTTATTTTAATTATTTTTAA
+
+= =
+
 Alignment of protein sequences with the correct protein on top and the 4 residue long frame shift in the curated model from genomic sequence below.
 
 <pre>
@@ -47,6 +53,8 @@ correct  241   SVAELKNISVALRSRGLDWIHQFHKLGATTRLVELLSLYVQQKDHTEESLQKQLECLNCI  300
                SVAELKNISVALRSRGLDWIHQFHKLGATTRLVELLSLYV +K HTEESLQKQLECLNCI
 genomic  241   SVAELKNISVALRSRGLDWIHQFHKLGATTRLVELLSLYVNKKSHTEESLQKQLECLNCI  300
 </pre>
+
+
 
 --pfey April 2022
 
