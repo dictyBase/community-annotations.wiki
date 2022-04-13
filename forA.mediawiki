@@ -40,9 +40,13 @@ genomic  1052  TTAGGTGCTACTACTCGTTTAGTTGAATTATTAAGTTTATATGT-CAACAAAAAGA  1106
 correct  796   TTAGGTGCTACTACTCGTTTAGTTGAATTATTAAGTTTATATGTACAACAAAAAGA  851
 </pre>
 
-In bold is the current coding sequence with the missing A nt; to render the sequence in frame after the genomic deletion the splice donor is not GTTTTA but non-consensus, TTTATT.
+In bold is the current coding sequence with the missing A nt; to render the sequence in frame after the genomic deletion the splice donor is not GTAAGT but non-consensus, TAAGTT.
 
-'''AGTTGAATTATTAAGTTTATATGTCAACAAAAAGAGTAAG'''TTTATTTTAATTATTTTTAA
+'''AGTTTATATGTCAACAAAAAGAGT'''AAGTTTATTTTAATTATTTTTAA
+
+This is the correct sequence and splice site from GenBank AB082542
+
+'''AGTTTATATGTACAACAAAAAGA'''GTAAGTTTATTTTAATTATTTTTAA
 
 = =
 
