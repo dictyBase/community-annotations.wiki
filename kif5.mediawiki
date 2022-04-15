@@ -1,0 +1,11 @@
+==External resources==
+
+* Georgetown Bioinformatics graduate program 2009
+* View annotations for [http://pir.georgetown.edu/cgi-bin/race/race_p.pl?sum=1&id=Q8T135 UniProtKB Q8T135]. Annotated by Pratibha Dubey.<br> 
+
+
+
+
+
+= =
+return to [https://dictycr.org/gene/DDB_G0276369 kif5 Gene Page]
