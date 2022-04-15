@@ -1,0 +1,7 @@
+==External resources==
+
+* Georgetown Bioinformatics graduate program 2009
+* View annotations for [http://pir.georgetown.edu/cgi-bin/race/race_p.pl?sum=1&id=Q9NGQ2 UniProtKB Q9NGQ2]. Annotated by Adam W. Oaks.<br> 
+
+= =
+return to [https://dictycr.org/gene/DDB_G0290963 kif1 Gene Page]
