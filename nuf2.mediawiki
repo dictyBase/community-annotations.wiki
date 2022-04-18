@@ -1,0 +1,6 @@
+Yeast NUF2 a member of the a three-member complex with spc25 and ndc80, involved in connecting the chromosomes to the spindle fibers.  As expected for genes involved in cell cycle progression, Dictyostelium nuf2 is overexpressed (18-fold) in a Dicty strain lacking the retinoblastoma-like gene rblA (Doquang et al, in preparation).  Most genes involved in cell cycle progression are overexpressed in this strain.
+
+Harry MacWilliams, September 2009
+
+= =
+return to [https://dictycr.org/gene/DDB_G0279553 nuf2 Gene Page]
