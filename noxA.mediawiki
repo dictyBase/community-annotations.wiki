@@ -1,0 +1,8 @@
+==External resources==
+
+* Georgetown Bioinformatics graduate program 2009
+* View annotations for [http://pir.georgetown.edu/cgi-bin/race/race_p.pl?sum=1&id=Q9XYS3 UniProtKB Q9XYS3]. Annotated by Kyle DiVito.<br> 
+
+
+= =
+return to [https://dictycr.org/gene/DDB_G0289653 noxA Gene Page]
