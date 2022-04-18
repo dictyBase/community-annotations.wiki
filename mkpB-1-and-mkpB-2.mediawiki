@@ -1,0 +1,7 @@
+The single Dicty homologue of the cofilin phosphatase slingshot.
+
+Robert Insall July 2007
+
+= =
+return to [https://dictycr.org/gene/DDB_G0273199 mkpB-1 Gene Page] <br>
+return to [https://dictycr.org/gene/DDB_G0273729 mkpB-2 Gene Page]
