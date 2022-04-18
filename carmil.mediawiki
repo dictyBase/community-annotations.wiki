@@ -1,6 +1,6 @@
 ==External resources==
-* Georgetown Bioinformatics graduate program 2009
 
+* Georgetown Bioinformatics graduate program 2009
 * View annotations for [http://pir.georgetown.edu/cgi-bin/race/race_p.pl?sum=1&id=Q95VZ3 UniProtKB Q95VZ3]. Annotated by Perri Pleeter.<br>  
 
 
