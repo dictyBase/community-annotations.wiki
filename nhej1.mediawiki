@@ -1,0 +1,9 @@
+DDB G0284785 is similar (blasts both ways) to XLF/Cernunnos/NHEJ1, a recently-described component of the nonhomologous end-joining DNA repair pathway (see Buck et al, Cell 124, 287-99 (2006), [https://pubmed.ncbi.nlm.nih.gov/16439204 16439204]; Yano et al, Int J Biochem Cell Biol 41, 1237-40 (2008), [https://pubmed.ncbi.nlm.nih.gov/18992362 18992362].  The protein is thought to be recruited to double-strand breaks by the Ku dimer, and itself recuits the xrcc4-ligase4 (X4L4) ligase complex.
+
+Expression levels of the gene are very low in proliferating cells (2 hits in a mRNA seq study, where the modal gene received 250 hits).  It would be interesting to know if expression is induced by DNA-damaging agents.
+
+Harry MacWilliams, September 2009
+
+
+= =
+return to [https://dictycr.org/gene/DDB_G0284785 nhje1 Gene Page]
