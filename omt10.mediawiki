@@ -1,4 +1,4 @@
-There is a discrepancy between the genomic sequence and EST DDB0129718; an artificial 2 nt gap has been introduced to compensate for this. The difference is seen in the alignment below
+There is a discrepancy between the genomic sequence and EST DDB0129718; an artificial 2 nt gap has been introduced to compensate for this. The difference is seen in the alignment below.
 
 <pre>
 MEGVLSSLLASSLIVGFPSLIFVCSILIYYYLCVMKKKISSKDSLPPVIGVYIMRCIYSI
