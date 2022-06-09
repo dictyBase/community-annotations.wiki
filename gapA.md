@@ -1,4 +1,4 @@
-==External resources==
+### External resources
 
 * Georgetown Bioinformatics graduate program 2009
 
