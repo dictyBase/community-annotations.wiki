@@ -22,7 +22,7 @@ lig3   | 1.6x
 xrcc1  | 1.3x
 
 
-Ercc6-like is an essential component of the spindle checkpoint, which localizes to the kinetochore; in prometaphase it is found on thin threads that stretch between sister kinetochores.  It is thought to function as part of the tension sensor, the functional core of the spindle checkpoint [17218258](http://www.ncbi.nlm.nih.gov/pubmed/17218258).
+Ercc6-like is an essential component of the spindle checkpoint, which localizes to the kinetochore; in prometaphase it is found on thin threads that stretch between sister kinetochores.  It is thought to function as part of the tension sensor, the functional core of the spindle checkpoint [17218258](https://www.ncbi.nlm.nih.gov/pubmed/17218258).
 
 Other spindle checkpoint components are strongly overexpressed in the rblA null.  These include:  
 
