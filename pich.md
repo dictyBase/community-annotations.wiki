@@ -58,5 +58,5 @@ In Dictyostelium, a PICH-gfp fusion lights up centrosomal and nuclear structures
 
 Harry MacWilliams, September 2010
 
-= =
-return to [https://dictycr.org/DDB_G0288873 pich Gene Page]
+---------------------
+return to [pich gene](https://dictycr.org/gene/DDB_G0288873)
