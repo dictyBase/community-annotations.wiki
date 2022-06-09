@@ -4,4 +4,4 @@ Gareth Bloomfield, December 2010
 
 
 -------------
-return to [gene areA](http://dictycr/gene/DDB_G0279871)
+return to [gene areA](https://dictycr/gene/DDB_G0279871)
