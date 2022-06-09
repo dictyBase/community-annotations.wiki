@@ -15,6 +15,6 @@ ATRDIVQFVPFNNFSANPEALATETLREIPQQLLGFMNQNNYLPMSHRLK
 
 pfey 5 May 2020
 
-= =
-return to [https://dictycr.org//gene/cpnB-1 cpnB-1 Gene Page]
+--------------
+return to [cpnB-1 Gene Page](https://dictycr.org//gene/DDB_G0272875)
 
