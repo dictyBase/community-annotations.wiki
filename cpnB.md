@@ -1,7 +1,7 @@
-Correct protein sequence from GenBank AY593970, confirmed by ESTs: 
+Correct protein sequence from GenBank AY593970, confirmed by ESTs for both genes on Chr2 duplication: 
 
 <pre>
->DDB0231102 |Protein| gene: cpnB-1
+>Protein gene: cpnB
 MTTPISLSKPRVELRFKCSHLKNLDICSKSDPLIMVFDKRGEHGESIFVGQTEKINNNLN
 PEFKKSVIIDYHFENIQNLSFIVVDIDKEIKRVGDLEGNDIIGQYTTTLGNIISKPNKKV
 ISEIKHKGKETGVIEITAEEIRETGHNFLFKINGTKLDKKDLFTSDPYFKIYKTSSSGNV
@@ -16,5 +16,5 @@ ATRDIVQFVPFNNFSANPEALATETLREIPQQLLGFMNQNNYLPMSHRLK
 pfey 5 May 2020
 
 --------------
-return to [cpnB-1 Gene Page](https://dictycr.org//gene/DDB_G0272875)
-
+return to [cpnB-1 Gene Page](https://dictycr.org/gene/DDB_G0272875)<br>
+return to [cpnB-2 Gene Page](https://dictycr.org/gene/DDB_G0274051)
