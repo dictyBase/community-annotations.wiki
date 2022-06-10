@@ -1,7 +1,7 @@
 ==External resources==
 
-* Georgetown Bioinformatics graduate program 2009
-* View annotations for [http://pir.georgetown.edu/cgi-bin/race/race_p.pl?sum=1&id=Q8MLZ3 UniProtKB Q8MLZ3]. Annotated by Pratibha Dubey.<br> 
+Georgetown Bioinformatics graduate program 2009<br>
+View annotations for [http://pir.georgetown.edu/cgi-bin/race/race_p.pl?sum=1&id=Q8MLZ3 UniProtKB Q8MLZ3]. Annotated by Pratibha Dubey.<br> 
 
 
 
