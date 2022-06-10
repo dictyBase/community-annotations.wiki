@@ -1,8 +1,8 @@
 ### External resources
 
-* Georgetown Bioinformatics graduate program 2009
+Georgetown Bioinformatics graduate program 2009<br>
 
-* View annotations for [UniProtKB O00899](http://pir.georgetown.edu/cgi-bin/race/race_p.pl?sum=1&id=O00899). Annotated by Karly Mather.<br> 
+View annotations for [UniProtKB O00899](http://pir.georgetown.edu/cgi-bin/race/race_p.pl?sum=1&id=O00899). Annotated by Karly Mather.<br> 
 
 
 
