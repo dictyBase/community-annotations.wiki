@@ -15,7 +15,7 @@ We have found very similar results including human, C. elegans and D. melanogast
 
 [[https://user-images.githubusercontent.com/1349602/157701250-5a7af533-923b-4036-aa00-036c36a05c49.jpg]]
 
-Pascale Gaudet 20 October 2009
+Pascale Gaudet October 2009
 
 
 -----
