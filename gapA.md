@@ -9,5 +9,5 @@ View annotations for [UniProtKB O00899](http://pir.georgetown.edu/cgi-bin/race/r
 
 
 
-------------
+-----
 return to [gapA Gene Page](https://dictycr.org/gene/DDB_G0269140) 
