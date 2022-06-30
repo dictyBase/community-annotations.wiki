@@ -5,5 +5,5 @@ For more information, read a summary of what is known about [[Mitochondrial Carr
 
 
 
-= =
-return to [https://dictycr.org/gene/DDB_G0267454 ancA Gene page]
+------------
+return to [ancA Gene page](https://dictycr.org/gene/DDB_G0267454)
