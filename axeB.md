@@ -74,7 +74,8 @@ translation<br>
      gene            12688..14922
 [gene axeB](https://www.ncbi.nlm.nih.gov/nuccore/HF565448.1?from=12688&to=14922)<br>
 
-----
 
 Gareth Bloomfield 2015
 
+---
+return to [axeB Gene page](https://dictycr.org/gene/DDB_G0350652) 
