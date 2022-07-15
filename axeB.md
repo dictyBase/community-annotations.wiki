@@ -2,10 +2,10 @@ Mutated in derivatives of strains AX2 and AX3;<br>
 substituted by 749bp fragment of chromosome 1 sequence<br>
    
 Edited from [GenBank HF565448](https://www.ncbi.nlm.nih.gov/nuccore/HF565448)
-     [CDS](https://www.ncbi.nlm.nih.gov/nuccore/HF565448.1?location=3954:4016,4136:4393,4481:11977)             join(3954..4016,4136..4393,4481..11977)
-gene=_axeB_
-                 product= neurofibromin 1
-                     protein_id= [CCP42396.1](https://www.ncbi.nlm.nih.gov/protein/584458438)<br>
+     [CDS](https://www.ncbi.nlm.nih.gov/nuccore/HF565448.1?location=3954:4016,4136:4393,4481:11977)             join(3954..4016,4136..4393,4481..11977)<br>
+gene= _axeB_<br>
+product= neurofibromin 1<br>
+protein_id= [CCP42396.1](https://www.ncbi.nlm.nih.gov/protein/584458438)<br>
                      
 translation<br>
                      <pre>
