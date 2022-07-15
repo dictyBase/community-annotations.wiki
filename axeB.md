@@ -8,55 +8,54 @@ product= neurofibromin 1<br>
 protein_id= [CCP42396.1](https://www.ncbi.nlm.nih.gov/protein/584458438)<br>
                      
 translation<br>
-                     <pre>
-                     MASNDFEEKLISDLIGRINVQIKLHKNVGGYQTQDQIQQEHIRK
-                     FNEDTLIHLSASRLMIIATGLSDSLENLIKRKDKDETNEHNAWAQTYILELLAKCMAH
-                     QWHHIKSQFRNVQGLDEKEAIRLKEKEEQILPPPLEEMLAKTILSHCMTCLMKSYTNG
-                     GELELQVSSGKVIFQLSATNYETVSGKITEIIHAIVTGKETDESQFYLVEHMNLNSKR
-                     LSELLDKITKSAQHFKKERQQLIISQVMKKAVWNWIDNYPMEFVSLCQSGERLPGNPD
-                     VLFDILDGWAKKTTLKNSFWPLQTMLLILCPDILLKIYKDKSTDFASKEKFLDSLKKS
-                     LKVGKLADVASVCYVDICKASTFVSKSDMSALRYIVPAIETELKERLFSNKSAEGPYD
-                     LELMTDSLISSFRISPRKVQTLIPEFFSPDSPPHYKLVLVKSLLRIAQEGNSLPWNPT
-                     IADAYPLVAGPLRQLFQDNLASIRSYLHLKNATDKKSKSQFERIQLDIQIMSFLIQLF
-                     LADPNLPLYSLKTPAQDLEEIRNIIIGLCFCSSQFHLPEISEVSTETLLKFHNPIYIE
-                     SWCAKNMINGFWEISSAVNVSLANTLIEQKEIKAEQIQKLVTLLEEILVRRNSFLEKY
-                     KDNLRPEQSVRDVRSQGSTKLEVALLIHLCSSEPDICSKCATCFGLLCEEIEILGEMD
-                     EVNSIVSNYNVYKKLSTAGVLQTGRQHQQKVIRTLLRRMEAQTTGNFAAWEDVYSRWN
-                     ALTPALLYNDEQDKTKKEKLAANVIPRLITDKTAAEVKQEWHNGLGFLCGLSAVTFNK
-                     ETTVKVTPSEQQRGLRPNFQKKNQPTEKVVKVINSFMDELMELIVSDNAFIRETAMSL
-                     IGTGLSPASYSYLFRHLQAELQSYFGEAGQLEVNDRYTLFVDQVIGIVKHILDLSHEA
-                     DDLSMVTSFEGLMLLIIKYINYLVQSTTSLKIKKNFCSLLEVMMVKRQYISFGKEMEF
-                     RNTLVENIIEWTSDFNLKSSLSVSTDNNSRIDAQVLADPASKNEIILTKKLLKEVDVA
-                     CITTMASLLRGLVLSSGGDGDTAAQQQINSNNKFGKYFTFFTTLLTRCKQDGESPPQL
-                     AENTIKSLSNMLSANISSGLEYFVTMGYHEDHETRSAFLRVIANILNQGTGFVIEDDN
-                     SSDRYEKFVELLLESDYNCIIALGEITQITEADEVAKVLVHFSEANDKTMSVLKAVIQ
-                     HEVAITEGANTLFRRNSVATKMLAAYAKLVGGPYLKATLYPVIKNIQASTQSMEIDPG
-                     KIAPGEDIVANTTSLINLTKQFIGAIQNSTNLLPTSFREICNYISKVVSERFPGSERM
-                     AIGGIMFLRFICPAIVSPEGFGIINTVAQGGQSSSNSISKETRRALVLCTKILQNIAN
-                     GQMGVRENYMSNLNQFVNEHAKVIDDIFESFTILGGESTPVPKTNITDEQRDEDIIVL
-                     HQHFSFSLEKITNHISTIMNQKEVADRLIQILQRLGPPPDIQDAKKKGGMVSRSTQQS
-                     SKSTGTFYEEFMRRFSNLNTESLKQKKIFFKHGITKEKYPVFYYIARRLESSIDMEHL
-                     LYHILKTLQDSIRSPFVLVIDCTLVGVEHQIPLPWCTTWLRHFPDIAETLKSIIIVNP
-                     NHTFKKYSKRLGKLMGSAVGKKIQFVTHPQRFYEMIPENESGLPSSSIAVETDVKSTF
-                     SPVLKLSGQYGGEKMITLRVSTDLLQLVSINLHTIFGKQTSLIDLFHISNVLDISRSP
-                     IDEDQEFIIKYEYEGVRTMTFRSPAIQQVIQAVNQSKARWKLSKPETKISNRVFRPQD
-                     IPGTLLNVALLNLGSTKNALRVASYNMLSALCRNSNFSLKHQLLETNGLCIPKNSTQF
-                     VIRVSEKLAKTETALTLEFLTECLHGITKASAVAKYLILDYISPWIPNLVIFCQKSEN
-                     FEEKYQKTINVITSLIDLGVREASMKSIILSKVWETFGRQDPELVNLALKCCLKKCIE
-                     SGFGGNACEIVGEMISSMACESPQLVSGKIIHKLIKLLERTGDVAAHELSEHKLWPQI
-                     IVYLRLLLQLSFDNLIYAQQYLPELLFIICTLFSTGNVNVRITTHGLLINTVHSLYTT
-                     LVSNESKLQGLPFMLTEFGQPSFKLLFGIGGASLNIDFTTPDPTSKELEKMSITNVDP
-                     VVSAILQVLNICSPNGQSIGTSWHSRWLSFTTINSMRPNPPIQARSFITLGIIARSST
-                     FVTDELFENIIRVLKSVVSSSSPKVIQENNDLIVGTLSCLTKLFEYLPVNSRFLTSLF
-                     WVATTFIQVYDPRIFTAAITFLEVMLKVLDRADLFKESVARTFMGSREPHNIILAKLD
-                     TITGVSFESNFSFAIASHLLKGLKYPSTKTTTSRLLTTFMTITAKKSSGSAILGYLTA
-                     LLITEGEVSNLDQIMQLASDGGTSNHSTNRTTTSQTLHILFNDHMVPDVDHASLLFTF
-                     LVTILSHTDREHEQLFIYEALKEGVQFMPQAFPVIYKSFIPKLSSVISSSQIEKMMSA
-                     SLSIMEHMFSIEPPKSEMVAPHLASSPPLSSSPPLSSSNSSVSSLSSSNNNISVGSNG
-                     ANGGSQLNLANGNHHLYGIAHLKKLGFQGLPDCGSGFNRPSTQSINDSILKTLAELLN
-                     QISSQQLKH
-                     </pre>
+<pre>
+        1 masndfeekl isdligrinv qiklhknvgg yqtqdqiqqe hirkfnedtl ihlsasrlmi
+       61 iatglsdsle nlikrkdkde tnehnawaqt yilellakcm ahqwhhiksq frnvqgldek
+      121 eairlkekee qilpppleem laktilshcm tclmksytng gelelqvssg kvifqlsatn
+      181 yetvsgkite iihaivtgke tdesqfylve hmnlnskrls elldkitksa qhfkkerqql
+      241 iisqvmkkav wnwidnypme fvslcqsger lpgnpdvlfd ildgwakktt lknsfwplqt
+      301 mllilcpdil lkiykdkstd faskekflds lkkslkvgkl advasvcyvd ickastfvsk
+      361 sdmsalryiv paietelker lfsnksaegp ydlelmtdsl issfrisprk vqtlipeffs
+      421 pdspphyklv lvksllriaq egnslpwnpt iadayplvag plrqlfqdnl asirsylhlk
+      481 natdkksksq feriqldiqi msfliqlfla dpnlplyslk tpaqdleeir niiiglcfcs
+      541 sqfhlpeise vstetllkfh npiyieswca knmingfwei ssavnvslan tlieqkeika
+      601 eqiqklvtll eeilvrrnsf lekykdnlrp eqsvrdvrsq gstklevall ihlcssepdi
+      661 cskcatcfgl lceeieilge mdevnsivsn ynvykklsta gvlqtgrqhq qkvirtllrr
+      721 meaqttgnfa awedvysrwn altpallynd eqdktkkekl aanviprlit dktaaevkqe
+      781 whnglgflcg lsavtfnket tvkvtpseqq rglrpnfqkk nqptekvvkv insfmdelme
+      841 livsdnafir etamsligtg lspasysylf rhlqaelqsy fgeagqlevn drytlfvdqv
+      901 igivkhildl sheaddlsmv tsfeglmlli ikyinylvqs ttslkikknf csllevmmvk
+      961 rqyisfgkem efrntlveni iewtsdfnlk sslsvstdnn sridaqvlad paskneiilt
+     1021 kkllkevdva cittmasllr glvlssggdg dtaaqqqins nnkfgkyftf fttlltrckq
+     1081 dgesppqlae ntikslsnml sanissgley fvtmgyhedh etrsaflrvi anilnqgtgf
+     1141 vieddnssdr yekfvellle sdynciialg eitqiteade vakvlvhfse andktmsvlk
+     1201 aviqhevait egantlfrrn svatkmlaay aklvggpylk atlypvikni qastqsmeid
+     1261 pgkiapgedi vanttslinl tkqfigaiqn stnllptsfr eicnyiskvv serfpgserm
+     1321 aiggimflrf icpaivspeg fgiintvaqg gqsssnsisk etrralvlct kilqniangq
+     1381 mgvrenymsn lnqfvnehak viddifesft ilggestpvp ktnitdeqrd ediivlhqhf
+     1441 sfslekitnh istimnqkev adrliqilqr lgpppdiqda kkkggmvsrs tqqsskstgt
+     1501 fyeefmrrfs nlnteslkqk kiffkhgitk ekypvfyyia rrlessidme hllyhilktl
+     1561 qdsirspfvl vidctlvgve hqiplpwctt wlrhfpdiae tlksiiivnp nhtfkkyskr
+     1621 lgklmgsavg kkiqfvthpq rfyemipene sglpsssiav etdvkstfsp vlklsgqygg
+     1681 ekmitlrvst dllqlvsinl htifgkqtsl idlfhisnvl disrspided qefiikyeye
+     1741 gvrtmtfrsp aiqqviqavn qskarwklsk petkisnrvf rpqdipgtll nvallnlgst
+     1801 knalrvasyn mlsalcrnsn fslkhqllet nglcipknst qfvirvsekl aktetaltle
+     1861 flteclhgit kasavakyli ldyispwipn lvifcqksen feekyqktin vitslidlgv
+     1921 reasmksiil skvwetfgrq dpelvnlalk cclkkciesg fggnaceivg emissmaces
+     1981 pqlvsgkiih klikllertg dvaahelseh klwpqiivyl rlllqlsfdn liyaqqylpe
+     2041 llfiictlfs tgnvnvritt hgllintvhs lyttlvsnes klqglpfmlt efgqpsfkll
+     2101 fgiggaslni dfttpdptsk elekmsitnv dpvvsailqv lnicspngqs igtswhsrwl
+     2161 sfttinsmrp nppiqarsfi tlgiiarsst fvtdelfeni irvlksvvss sspkviqenn
+     2221 dlivgtlscl tklfeylpvn srfltslfwv attfiqvydp riftaaitfl evmlkvldra
+     2281 dlfkesvart fmgsrephni ilakldtitg vsfesnfsfa iashllkglk ypstktttsr
+     2341 llttfmtita kkssgsailg yltalliteg evsnldqimq lasdggtsnh stnrtttsqt
+     2401 lhilfndhmv pdvdhasllf tflvtilsht dreheqlfiy ealkegvqfm pqafpviyks
+     2461 fipklssvis ssqiekmmsa slsimehmfs ieppksemva phlassppls sspplsssns
+     2521 svsslsssnn nisvgsngan ggsqlnlang nhhlygiahl kklgfqglpd cgsgfnrpst
+     2581 qsindsilkt laellnqiss qqlkh
+</pre>
 
+**Genomic coordinates:**<br>
 [exon 3954..4016](https://www.ncbi.nlm.nih.gov/nuccore/HF565448.1?from=3954&to=4016)           
                      gene=_axeB_   
                      number=1<br>  
