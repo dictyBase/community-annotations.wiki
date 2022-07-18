@@ -4,5 +4,7 @@ Description: Copper chaperone for superoxide dismutase specifically delivers Cu 
 
 
 Christophe Anjard, April 2007
-= =
-return to [https://dictycr.org/gene/DDB_G0291031 ccs Gene Page]
+
+
+---
+return to [ccs Gene Page](https://dictycr.org/gene/DDB_G0291031)
