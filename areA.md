@@ -3,5 +3,5 @@ Significantly down-regulated after infection with _Legionella pneumophila_ and u
 Gareth Bloomfield, December 2010
 
 
--------------
+---
 return to [gene areA](https://dictycr/gene/DDB_G0279871)
