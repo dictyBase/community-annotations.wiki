@@ -7,7 +7,7 @@ Harry MacWilliams, November 2009
  
 
 
-A tree comparing rfc1, ctf18, and another rfc1-family protein, elg1, from various organisms, including Dicty, can be seen on the community annotation page for [elg1](https://github.com/dictyBase/community-annotations/wiki/elg1).  This tree makes it fairly clear that Dicty has orthologs of all three.
+A tree comparing rfc1, ctf18, and another rfc1-family protein, elg1, from various organisms, including Dicty, can be seen on the community annotation page for [[elg1]].  This tree makes it fairly clear that Dicty has orthologs of all three.
 
 Harry MacWilliams, December 2009 
 
