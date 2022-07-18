@@ -1,6 +1,6 @@
 The provisional identification of this gene DDB_G0280249 as Ase1 is supported by its threefold overexpression in a Dicty strain lacking the Dicty retinoblastoma-like gene rblA (Doquang et al, in preparation).  Most genes whose products are involved in cell cycle progression are overexpressed in this strain.
 
-Ase1 is a microtubule associated protein, resident in the midbody of the mitotic spindle; it is phosphorylated by cdk1 during mitotic entry, dephosphorylated by the mitotic-exit specific phosphatase cdc14, and degraded by the anaphase promoting complex (see Khmelinskii and Schiebel, Cell Cycle 7, 283-6 (2008).  In budding yeast, ase1 is required for spindle elongation and stabilization.
+Ase1 is a microtubule associated protein, resident in the midbody of the mitotic spindle; it is phosphorylated by cdk1 during mitotic entry, dephosphorylated by the mitotic-exit specific phosphatase cdc14, and degraded by the anaphase promoting complex (see [Khmelinskii and Schiebel, Cell Cycle 7, 283-6 (2008)](https://pubmed.ncbi.nlm.nih.gov/18235228).  In budding yeast, ase1 is required for spindle elongation and stabilization.
 
 Harry MacWilliams, May 2009
 
@@ -15,5 +15,5 @@ Harry MacWilliams, July 2010
 
 
 
-= =
-return to [https://dictycr.org/gene/DDB_G0280249 ase1A Gene Page]
+---
+return to [ase1A Gene Page](https://dictycr.org/gene/DDB_G0280249)
