@@ -44,6 +44,7 @@ Genomic:  120  aagaggtgaacatggtgaatcaatatttgtaggacaaactgaaaaaattaacaataattt 179
 </pre>
 
 pfey July 2022
-----
+
+---
 return to [cpnB-1 Gene Page](https://dictycr.org/gene/DDB_G0272875)<br>
 return to [cpnB-2 Gene Page](https://dictycr.org/gene/DDB_G0274051)
