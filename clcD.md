@@ -20,7 +20,7 @@ TWKLPSVNDFNFDPADYSQEIDLSDVMNLTVITVNVEFAVSEAFQLFRTMGLRHMPVVNE
 NNKLKGIITKKDLLEKTCEQRYRELNHMKLGIDQLIHVGDE
 </pre>
 
-pfey 2 October 2009
+pfey October 2009
 
 Protein Alignment with correct protein on top and protein derived from genomic DNA at bottom with the missing Ile residue.
 
@@ -54,7 +54,7 @@ EST: 378   aggagaagttggtcaaaggtctcattttacgtactcaattattaatgattttagaacgta 437
 cDNA: 2573 aggagaagttggtcaaaggtctcattttacgtactcaattattaatgattttagaacgta 2632
 </pre>
 
-pfey July 18, 2022
+pfey July 2022
 
 
 ---
