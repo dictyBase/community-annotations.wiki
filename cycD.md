@@ -2,5 +2,5 @@ Dicty cycD lacks the LxCxE "retinoblastoma-interaction" motif found in most D cy
 
 Harry MacWilliams, July 2009  
 
-= =
-return to [https://dictycr.org/gene/DDB_G0277439 cycD Gene Page]
+---
+return to [cycD Gene Page](https://dictycr.org/gene/DDB_G0277439)
