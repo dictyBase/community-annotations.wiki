@@ -5,5 +5,5 @@ I used an mRNAseq read fitter which is particular friendly to splice variants (i
 
 Harry MacWilliams, October 2010
 
-= =
-return to [https://dictycr.org/gene/DDB_G0277501 capB Gene Page]
+---
+return to [capB Gene Page](https://dictycr.org/gene/DDB_G0277501)
