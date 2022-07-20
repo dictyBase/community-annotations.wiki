@@ -18,7 +18,7 @@ NIKPTLPPTVTKKPSTTSPAISTTNANETPKPSGFLSGISTRSTTTSTNQQPSEKSGFIG
 GIPNLFSVKPLTPST
 </pre>
 
---rdodson 08 June 2011
+rdodson June 2011
 
 = =
 
@@ -29,12 +29,37 @@ Correct: 361 ATQSQTPTPTPTKASGFLGGYFGGYNTPTPTQTQTPTPTPTQTPTPTQTQRQTQTPTITI 420
              ATQSQTPTPTPTKASGFL GYFGGYNTPTPTQTQTPTPTPTQTPTPTQTQRQTQTPTITI 
 Genomic: 361 ATQSQTPTPTPTKASGFL-GYFGGYNTPTPTQTQTPTPTPTQTPTPTQTQRQTQTPTITI 419
 
-
 Correct: 421 APTPTQTQTLTPTPTLTPTPTQTPTITPTLTPTPTQTQTPTPTPTKASGFLGGIFGGINA 480
              APTPTQTQTLTPTPTLTPTPTQTPTITPTLTPTPTQTQTPTPTPTKASGFL GIFGGINA 
 Genomic: 420 APTPTQTQTLTPTPTLTPTPTQTPTITPTLTPTPTQTQTPTPTPTKASGFL-GIFGGINA 478
 </pre>
 
--- pfey 18 March 2022
-= =
-return to [https://dictycr.org/gene/DDB_G0274801 DDB_G0274801 Gene Page]
+Nucleotide alignment of genomic sequence on top and AX4 reference sequence at bottom showing the triplets TGA instead of GGA at gene genomic position 841 and 1119.
+
+<pre>
+genomic: 841     tgaggctattttggaggttacaatacaccaacaccaacccaaacacaaacaccaacacca 900
+                  ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||| 
+ref-seq: 3160163 ggaggctattttggaggttacaatacaccaacaccaacccaaacacaaacaccaacacca 3160104
+
+genomic: 901     acaccaactcaaacaccaacacctacacaaactcaaagacaaactcaaaccccaacaata 960
+                 |||||||||||||||||||||||||||||||||||||||||||||||||||||||||||| 
+ref-seq: 3160103 acaccaactcaaacaccaacacctacacaaactcaaagacaaactcaaaccccaacaata 3160044
+
+genomic: 961     acaatagcaccaacaccaacacaaactcaaaccctaacaccaacaccaacactaacacca 1020
+                 |||||||||||||||||||||||||||||||||||||||||||||||||||||||||||| 
+ref-seq: 3160043 acaatagcaccaacaccaacacaaactcaaaccctaacaccaacaccaacactaacacca 3159984
+
+genomic: 1021    accccaactcaaaccccaacaataacaccaacactaacaccaacaccaactcaaactcaa 1080
+                 |||||||||||||||||||||||||||||||||||||||||||||||||||||||||||| 
+ref-seq: 3159983 accccaactcaaaccccaacaataacaccaacactaacaccaacaccaactcaaactcaa 3159924
+
+genomic: 1081    acaccaacaccaacaccaacaaaagcatctggtttcttatgaggcatttttggtggtatc 1140
+                 ||||||||||||||||||||||||||||||||||||||| |||||||||||||||||||| 
+ref-seq: 3159923 acaccaacaccaacaccaacaaaagcatctggtttcttaggaggcatttttggtggtatc 3159864
+</pre>
+
+pfey March 2022
+
+---
+
+return to [DDB_G0274801 Gene Page](https://dictycr.org/gene/DDB_G0274801)
