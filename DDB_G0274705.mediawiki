@@ -8,18 +8,34 @@ WLLYLNSAPLYNATKERFPNIFKWLDLINQRESIKQVNQSISDGFKNFNPSLLRALFTND
 PELINAKAPIGIENVILKYD
 </pre>
 
---pfey 22 December 2008
+pfey December 2008
 
-= =
+---
 
-Protein alignment of correct sequence derived from ESTs  (DDB0164011, DDB0023106) on top with dictybase curated model derived from the genomic sequence, below.
+Protein alignment of correct sequence derived from ESTs  (DDB0164011, DDB0023106) on top with dictybase curated model derived from the genomic sequence, below; an artificial gap has been introduced to keep the gene and thus protein in frame.
 <pre>
 Correct: 121 GPAFGQYFHFSFFSPTVQEYSLHRFNNEAQRILRLLDDRLSVSTYIGGNEFSIADIASAG 180
              GPAFGQYFHFSFFSPTVQEYSLHRFNNEAQRILRLLDDRLS STYIGGNEFSIADIASAG 
 Genomic  121 GPAFGQYFHFSFFSPTVQEYSLHRFNNEAQRILRLLDDRLS-STYIGGNEFSIADIASAG 179
 </pre>
 
--- pfey 18 March 2022
+Nucleotide alignment with genomic DNA on top and EST DDB0023106 sequence at bottom; note the missing t nucleotide in the genomic sequence. 
 
-= =
-return to [https://dictycr.org/gene/DDB_G0274705 DDB_G0274705 Gene Page]
+<pre>
+Genome: 1620 tcaagaatattctttacatagatttaataatgaagcacaacgtattcttagattattaga 1679
+             |||||||||||||||||||||||||||||||||||||||||||||||||||||||||||| 
+EST:    68   tcaagaatattctttacatagatttaataatgaagcacaacgtattcttagattattaga 127
+
+Genome: 1680 cgatagattatcag-atcaacatatattggtggaaatgaattttctattgcagatattgc 1738
+             |||||||||||||| ||||||||||||||||||||||||||||||||||||||||||||| 
+EST:    128  cgatagattatcagtatcaacatatattggtggaaatgaattttctattgcagatattgc 187
+
+Genome: 1739 aagtgcaggttggttattatacttaaactctgcaccattatataatgcaactaaagaacg 1798
+             |||||||||||||||||||||||||||||||||||||||||||||||||||||||||||| 
+EST:    188  aagtgcaggttggttattatacttaaactctgcaccattatataatgcaactaaagaacg 247
+</pre>
+
+pfey  March 2022
+
+---
+return to [DDB_G0274705 Gene Page](https://dictycr.org/gene/DDB_G0274705)
