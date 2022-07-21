@@ -13,4 +13,4 @@ Harry MacWilliams, August 2010
 
 ---
 
-return to [pyk3 Gene Page](https://dcr.org/gene/DDB_G0289001)
+return to [pyk3 Gene Page](https://dictycr.org/gene/DDB_G0289001)
