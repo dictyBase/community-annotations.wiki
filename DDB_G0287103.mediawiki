@@ -1,6 +1,0 @@
-DDB G0287103 is similar to timeless, which has been shown in Xenopus to form a complex at replication forks that plays a role in the DNA damage response, and is phosphorylated by cyclin-dependent kinases (see Errico et al, PNAS 104,14929-34 (2007), [https://pubmed.ncbi.nlm.nih.gov/17846426 17846426]). In Dictyostelium,  DDB G0287103 is induced 11-fold in a retinoblastoma-deficient strain.  Since the vast majority of mitotic and DNA replication genes are overexpressed in these cells, this supports a role of DDB G0287103 in Dictyostelium cell cycle progression.
-
-Harry MacWilliams, April 2009
-
-= =
-return to [https://dictycr.org/gene/DDB_G0287103 DDB_G0287103 Gene Page]
