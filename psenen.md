@@ -23,4 +23,4 @@ pfey July 2022
 
 ---
 
-return to [psenen Gene Page](https://dcr.org/gene/DDB_G0293484)
+return to [psenen Gene Page](https://dictycr.org/gene/DDB_G0293484)
