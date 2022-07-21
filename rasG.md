@@ -7,4 +7,4 @@ In order to determine the generality of the effect on early gene expression, mic
 Gareth Bloomfield November 2010
 
 ----
-return to [rasG Gene Page](https://dictycr/gene/DDB_G0293434)
+return to [rasG Gene Page](https://dictycr.org/gene/DDB_G0293434)
