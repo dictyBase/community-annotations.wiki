@@ -1,6 +1,8 @@
-The Schleicher group suggests DstB as name for this kinase, it might be the only GCK-V representative in _D. discoideum_ (see _svkA_).
+The Schleicher group suggests DstB as name for this kinase, it might be the only GCK-V representative in _D. discoideum_ (see _svkA_).<br>
+We are currently characterizing the knockout phenotype.
 
-Meino Rohlfs
+
+Meino Rohlfs August 2006
 
 ---
 
