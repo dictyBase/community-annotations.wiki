@@ -1,6 +1,0 @@
-==External resources==
-* Georgetown Bioinformatics graduate program 2009
-* View annotations for [http://pir.georgetown.edu/cgi-bin/race/race_p.pl?sum=1&id=Q9U1M9 UniProtKB Q9U1M9]. Annotated by Najla Alamry.<br> 
-
-= =
-return to [https://dictycr.org/gene/DDB_G0277851 dymB Gene Page]
