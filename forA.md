@@ -25,11 +25,11 @@ IQAEKIAKREAAKKLKEEEDAKKKQLAEERKQKGETVEVKESVVDDLLDTIASGDAFKNR
 RRRARKTDQDSTIEPIDL
 </pre>
 
---pfey June 2015
+pfey June 2015
 
-= =
+---
 
-Alignment of dictyBase genomic DNA on top, and the correct cDNA from GenBank AB082542 in the strangest below. Note the deletion of an A nucleotide in the genomic sequence which leads to a frame shift until the splice donor site GT..., which could not be used in the curated model to be in frame again after the 3rd intron (see below). 
+Alignment of dictyBase genomic DNA on top, and the correct cDNA from GenBank AB082542 in the strand below. Note the deletion of an A nucleotide in the genomic sequence which leads to a frame shift until the splice donor site GT..., which could not be used in the curated model to be in frame again after the 3rd intron (see below). 
 <pre>
 genomic  992   AAAAACATAAGTGTAGCCTTACGTTCCCGTGGTTTAGATTGGATTCACCAATTTCATAAA  1051
                ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
@@ -42,13 +42,13 @@ correct  796   TTAGGTGCTACTACTCGTTTAGTTGAATTATTAAGTTTATATGTACAACAAAAAGA  851
 
 In bold is the current coding sequence with the missing A nt; to render the sequence in frame after the genomic deletion the splice donor is not GTAAGT but non-consensus, TAAGTT.
 
-'''AGTTTATATGTCAACAAAAAGAGT'''AAGTTTATTTTAATTATTTTTAA
+**AGTTTATATGTCAACAAAAAGAG**TAAGTTTATTTTAATTATTTTTAA
 
-This is the correct bold coding sequence and splice site from GenBank AB082542.
+This is the correct bold coding sequence and splice site GTAAGT from GenBank AB082542.
 
-'''AGTTTATATGTACAACAAAAAGA'''GTAAGTTTATTTTAATTATTTTTAA
+**AGTTTATATGTACAACAAAAAGA**GTAAGTTTATTTTAATTATTTTTAA
 
-= =
+---
 
 Alignment of protein sequences with the correct protein on top and the 4 residue long frame shift in the curated model from genomic sequence below.
 
@@ -60,7 +60,8 @@ genomic  241   SVAELKNISVALRSRGLDWIHQFHKLGATTRLVELLSLYVNKKSHTEESLQKQLECLNCI  300
 
 
 
---pfey April 2022
+pfey April 2022
 
-= =
-return to [https://dictycr.org/gene/DDB_G0279607 forA Gene Page]
+---
+
+return to [forA Gene Page](https://dictycr.org/gene/DDB_G0279607)
