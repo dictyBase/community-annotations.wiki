@@ -1,4 +1,4 @@
-'''There are 4 nt discrepancies between the genomic sequence and EST and AX4 reference sequences. The correct sequences is displayed here and the differences are shown below. '''
+There are 4 nt discrepancies between the genomic sequence and EST and AX4 reference sequences. The correct sequences is displayed here and the differences are shown below.
 
 
 Correct protein sequence
@@ -20,7 +20,8 @@ VQQQLRQLQQQQQQNLQHQQQQPLEPLLQENPDYTGPANPVLNFLHSLLP
 WNDPSIQRERQLAATQGTQQPAPGFLDDYVDFSDEDENEN
 </pre>
 
-----
+---
+
 Correct cDNA sequence
 <pre>
 ATGTCAACAAGAGCATTAAAAAAGAAACAACATATTAACGTACAACATGTAGATAGTAGT
@@ -63,7 +64,10 @@ CCAGCACCAGGATTTTTAGATGATTATGTTGATTTTTCTGATGAAGATGAAAATGAAAAT
 TAA
 </pre>
 
-= =
+pgaudet 2010
+
+---
+
 Alignment of DNA sequences with correct cDNA on top and genomic cDNA at bottom. Note there are 4 G to A changes in the genomic sequence.
 
 <pre>
@@ -84,8 +88,8 @@ correct  1    MSTRALKKKQHINVQHVDSSSDEGSEEEVVVVVNSVKPKFSMLNLSDEDDDKSDQDENED  60
 genomic  1    MSTKALKKKQHINVQHVNSSSDEGSEKKVVVVVNSVKPKFSMLNLSDEDDDKSDQDENED  60
 </pre>
 
--- pfey April 2022
+pfey April 2022
 
+---
 
-= =
-return to [https://dictycr.org/gene/DDB_G0274217 lsrA Gene Page]
+return to [lsrA Gene Page](https://dictycr.org/gene/DDB_G0274217)
