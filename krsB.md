@@ -1,4 +1,4 @@
-**Krs2 - member of the Ste20 family of kinases**
+### Krs2 - member of the Ste20 family of kinases
 
 Krs2 encoded by gene _krsB_ is a Ste20-like kinase from the GCK-II/MST-subfamily, containing 4 calpain-domains-III.
 
