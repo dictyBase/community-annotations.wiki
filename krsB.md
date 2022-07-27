@@ -9,6 +9,8 @@ At the severin kinase page ([[svkA]]) more information about the Ste20-like kina
 
 There is one other gene with calpain-domain-III: [cplA](https://dictybase.org/gene/cplA)
 
+Meino Rohlfs 2006
 
+---
 
 return to [krsB Gene Page](https://dictycr.org/gene/DDB_G0267978)
