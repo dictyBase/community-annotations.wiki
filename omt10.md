@@ -9,18 +9,18 @@ HTQIINGYDFSKYKKVCDIGGGIGFLGFEIVNHNANTCVCVLELEETVRNGLEQSKVDEK
 KQRIIEEQRLVFKTGNMFIPRSIPSANLYIMMQVIHDWNNNDAIKILSSVASTMRMERNH
 TGQSPKLLIIDSILDDNINNDTYKRSCIPDIIMMAIVGGEERTLSQWGHIIKESGLQVLT
 IKKFNRPPFLSLIELTIQ
-<pre>
+</pre>
 
 Pascale Gaudet May 2008
 
-= =
+---
+
 Alignment of genomic sequence on top and EST DDB0129718 at the bottom showing the 1 nucleotide deletion in the genomic sequence which runs into a stop codon soon after if not corrected.
 
 <pre>
 genomic: 642  atatattgatgaaaaagatacttatattaaaaagatatttgattctgcaatgagacaaag 701
               |||||||||||||||||||||||||||||||||||||||||||||||||||||||||||| 
 EST:     566  atatattgatgaaaaagatacttatattaaaaagatatttgattctgcaatgagacaaag 507
-
 
 genomic: 702  aa-ttatgcaactaaaatacatacacaaataatcaatggttatgatttttcaaagtataa 760
               || ||||||||||||||||||||||||||||||||||||||||||||||||||||||||| 
@@ -43,7 +43,8 @@ Dpur  170  LAYPTFIDAWKSLKECVENGVTGFQNKHGVSFFQYIDEKDTYIKKIFDSAMKQRNNATKI  229
 Ddis  181  LSYPTFIDAWRSLKECIESGVSGFQAKHGMTFFQYIDEKDTYIKKIFDSAMRQRNYATKI  240
 </pre>
 
--- pfey April 2022
+pfey April 2022
 
-= =
-return to [https://dictycr.org/gene/DDB_G0290719 omt10 Gene Page]
+---
+
+return to [omt10 Gene Page](https://dictycr.org/gene/DDB_G0290719)
