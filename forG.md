@@ -23,8 +23,9 @@ KASGDNGAVQNKKIAGGADPLAALANAIKLGQTGLRKRPGPENSSGGSQLNLNK
 </pre>
 
 
---pfey October 2015
-= =
+pfey October 2015
+
+---
 
 Alignment of correct AX4 reference sequence on top and the forG cDNA in dicyBase at bottom.
 
@@ -54,7 +55,8 @@ correct: 601  PPPPPPPPPPGGKKAGAPGAPPTGPAAIQPNKPVINPSSKMKPLYWKRIILPPSNRNESI 660
 genomic: 601  PPPPPPPPPSGGKKAGAPGAPPTGPAAIQPNKPVINPSSKMKPLYWKRIILPPSNRNESI 660
 </pre>
 
---pfey April 2022
+pfey April 2022
 
-= =
-return to [https://dictyc.org/gene/DDB_G0277175 forG Gene Page]
+---
+
+return to [forG Gene Page](https://dictyc.org/gene/DDB_G0277175)
