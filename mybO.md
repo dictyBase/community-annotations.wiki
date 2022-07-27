@@ -14,7 +14,7 @@ On closer examination, MybO appears to be related to both DUO3 of plants and Gon
 
 As indicated above, DUO3 regulates cell cycle progression in developing pollen and appear to be specifically necessary for mitosis, as  mutant cells  accumulate in G2, or become polyploid.  DUO3 is expressed in somatic plant tissues mainly in meristerms, suggesting a role in cell proliferation, though it is apparently has no unique function in this case [19638475](https://pubmed.ncbi.nlm.nih.gov/19638475), [20514235](https://pubmed.ncbi.nlm.nih.gov/20514235).
 
-In _gon-4_ (gonadless) mutants of_ C elegans_, the gonadal precursors Z1 and Z4 fail to divide. The reason is not known [11112335(https://pubmed.ncbi.nlm.nih.gov/11112335).
+In _gon-4_ (gonadless) mutants of_ C elegans_, the gonadal precursors Z1 and Z4 fail to divide. The reason is not known [11112335](https://pubmed.ncbi.nlm.nih.gov/11112335).
 
 DUO3, Gon-4 share and MybO share two short sequence motifs, called the Gc1 and Gc2 regions.
 
