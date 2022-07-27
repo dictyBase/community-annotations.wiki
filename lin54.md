@@ -42,5 +42,7 @@ Query  426  KINNQIIIDKHSKGCHCRKSSCLKKYCECFQASIPCNENCKCYDCKN  472
 Sbjct  163  KTKKKVFAPGQRKPCNCTKSQCLKLYCDCFANGEFCR-DCNCKDCHN  208
 
 </pre>
-= =
-return to [http://dictybase.org/gene/DDB_G0281519 lin54 Gene Page]
+
+---
+
+return to [lin54 Gene Page](http://dictybase.org/gene/DDB_G0281519)
