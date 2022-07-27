@@ -29,9 +29,9 @@ LEEGSFDQAENGLINIVKRTQIANIIQEIQQYQQLSYSFAPVPIIKDFLLQIGGLQERAL
 YKQSKIIEP
 </pre> 
 
---rdodson August 2011
+rdodson August 2011
 
-= = 
+---
 
 Alignment of nucleotide sequences with AX4 reference sequence on top (TCA) and gefY genomic DNA with premature stop codon (TGA), at bottom.
 
@@ -53,7 +53,8 @@ correct  61    NNNNNNNNNNNNEEVKSTEPIQQILKRLNSKNKIEVGATPNDIPTSIPSVKNLGKKYDSK  120
 genomic  61    NNNNNNNNNNNNEEVK-TEPIQQILKRLNSKNKIEVGATPNDIPTSIPSVKNLGKKYDSK  119
 </pre>
 
---pfey April 2022
+pfey April 2022
 
-= =
-return to [https://dictycr.org/gene/DDB_G0276019 gefY Gene Page]
+---
+
+return to [gefY Gene Page](https://dictycr.org/gene/DDB_G0276019)
