@@ -6,10 +6,6 @@ April 2009
  
 
 
+---
 
-
-
-
-
-= =
-return to [https://dictycr.org/gene/DDB_G0280639 gtaT Gene Page]
+return to [gtaT Gene Page](https://dictycr.org/gene/DDB_G0280639)
