@@ -8,6 +8,7 @@ The phenotype of the krs1 knockout and GFP-fusion protein is published:
 
 Arasada, R., Son, H., Ramalingam, N., Eichinger, L., Schleicher, M., and Rohlfs, M. (2006). Characterization of the Ste20-like kinase Krs1 of _Dictyostelium discoideum_ [16842885](https://pubmed.ncbi.nlm.nih.gov/16842885)
 
+Meino Rohlfs 2006
 
 ---
 
