@@ -3,3 +3,7 @@ McfB is a mitochondrial carrier family protein (MCF). By sequence similarity, it
 For more information, read a summary of what is known about [[Mitochondrial Carrier Family (MCF)]] proteins  
 
 Gerard Klein and Michel Satre
+
+---
+
+return to [mcfB Gene Page](https://dictycr.org/gene/DDB_G0285599)
