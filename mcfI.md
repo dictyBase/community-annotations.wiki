@@ -4,3 +4,4 @@ For more information, read a summary of what is known about [[Mitochondrial Carr
 
 ---
 
+return to [mcfI Gene Page](https://dictycr.org/gene/DDB_G0271922)
