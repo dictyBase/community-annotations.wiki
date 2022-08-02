@@ -17,4 +17,4 @@ Goldberg, J.M., Manning, G., Liu, A., Fey, P., Pilcher, K.E., Xu, Y., and Smith,
 
 
 
-return to [http://dictybase.org/db/cgi-bin/gene_page.pl?dictybaseid=DDB0229414 pakE Gene Page]
+return to [pakE Gene Page](https://dictycr.org/gene/DDB_G0293932)
