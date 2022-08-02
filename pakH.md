@@ -8,7 +8,7 @@ The Schleicher group is currently investigating the knockout phenotype of PakH.
 
 **References**
 
-Goldberg, J.M., Manning, G., Liu, A., Fey, P., Pilcher, K.E., Xu, Y., and Smith, J.L. (2006). The dictyostelium kinome--analysis of the protein kinases from a simple model organism. PLoS Genet. 2, e38. [[http://dx.doi.org/10.1371/journal.pgen.0020038]]
+Goldberg, J.M., Manning, G., Liu, A., Fey, P., Pilcher, K.E., Xu, Y., and Smith, J.L. (2006). The dictyostelium kinome--analysis of the protein kinases from a simple model organism [PLoS Genet. 2, e38](https://pubmed.ncbi.nlm.nih.gov/16596165).
 
 Meino Rohlfs 2006
 
