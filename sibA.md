@@ -166,7 +166,7 @@ B: MNRILTLFILFISLFIVCEATHFRFGTMSWMPMGSHNTIKFSSNYAFR  48
 
 pfey January 2012
 
----****
+---
 
 cDNA from P. Cosson on top and from genomic DNA; genDNA) at bottom; note the 5' differences including the C residue insertion resulting in an artificial gap to prevent a frame shift in the curated model, and the amino acid changes seen above.
 
