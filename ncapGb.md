@@ -2,6 +2,6 @@ ncapGb is similar to the mitotic chromosomal condensation complex condensin subu
 
 Harry MacWilliams, April 2009
 
-----
+---
 
-return to [https://dictycr.org/gene/DDB_G0275129 ncapGb Gene Page]
+return to [ncapGb Gene Page](https://dictycr.org/gene/DDB_G0275129)
