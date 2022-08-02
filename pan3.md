@@ -1,4 +1,4 @@
-CDS: The sequence overlapping the two contigs (from ESTs) is displayed in upper case. 
+CDS: The sequence overlapping the two contigs (from ESTs) is displayed in upper case; the contig gap is the 4th "intron" in the curated model.
 
 <pre>
 atgatgtatcaacaacaaccaaaaaatcaaaaacaatgtaaaaatattgcactacatggt
@@ -42,7 +42,7 @@ agttataaagatttaaaaaaatgtatagactctgctttttcagaattggtctctcaaaaa
 tctcatatctag
 </pre>
 
-Protein sequence derived from ESTs that cover the gap between two contigs.
+Protein sequence derived from ESTs that cover the gap between two contig.
 <pre>
 MMYQQQPKNQKQCKNIALHGYCRNSDKCEFSHELTPQQQQQQQQQQQQQQQQQQQQQQQQ
 QQQQQQQQQQNSNGNGSNNTATSNNPIISPNSNIASPLKKSPIDNLTTSFQNLSTNQQTN
@@ -60,8 +60,8 @@ GVDEKILLMSRDEQSLLVVSYKDLKKCIDSAFSELVSQKSHI
 </pre>
 
 
--- pfey April 2022
+pfey April 2022
 
+---
 
-= =
-return to [https://dictycr.org/gene/DDB_G0279129 pan3 Gene Page]
+return to [pan3 Gene Page](https://dictycr.org/gene/DDB_G0279129)
