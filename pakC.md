@@ -1,6 +1,6 @@
 ### PakC - member of the the Pak-like subfamily of kinases
 
-PakC is the newest member of the Pak-like subfamily, which is part of the larger family of Ste20-like kinases in ''D. discoideum'' (see [[svkA]] (sevkin) for more on Ste20-like kinases).
+PakC is the newest member of the Pak-like subfamily, which is part of the larger family of Ste20-like kinases in _D. discoideum_ (see [[svkA]] (sevkin) for more on Ste20-like kinases).
 
 The Pak-like subfamily is specific for _D. discoideum_ and the kinase domains of its members [[PakE]], [[PakF]], [[PakG]] and [[PakH]], are closer related to GCKs as to PAKs (see also phylogenetic tree [[svkA]]). They contain a possible regulatory domain C-terminal to the kinase domain and, additionally, contain a N-terminal regulatory domain with a functional PDB/CRIB domain characteristic for PAKs (Goldberg _et al_.).
 
@@ -25,6 +25,8 @@ IQIAYVVKETLKALQYIHSLHRIHRDIKSDNILLGSEGSVKIADFGYAAQLTQKQQKRNT
 VVGTPYWMAPELIRGHDYGVKVDIWSLGIMMMEMAEGEPPYMDFPPLRALFLITTKGIPP
 LKETTKWSKTFQDFFSKCLDINVANRPDATDLLKHPFMDLACDSSEFKPLIQAARNV
 </pre>
+
+pfey Julu 2022
 
 ---
 
