@@ -1,6 +1,6 @@
 Phenotype:  small and aberrant fruiting body
 
-[[https://user-images.githubusercontent.com/1349602/228914172-91613553-a388-42f2-a786-76cff01c1ae2.jpg]]
+[[https://user-images.githubusercontent.com/1349602/228916125-e769f17c-680e-431e-8036-e1f43931aff9.jpg]]
 
 Iranfar, N. and Loomis, W.F. 1998.
 
