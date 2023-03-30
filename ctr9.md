@@ -1,6 +1,6 @@
 Phenotype:  aberrant fruiting body
 
-[[https://user-images.githubusercontent.com/1349602/228867949-b7b7e026-6b6c-42ba-9ba5-831d794584e6.png]]
+[[https://user-images.githubusercontent.com/1349602/228867981-587cb1e2-75e1-4efb-a4bd-4b15f716dae5.png]]
 
 Iranfar, N. and Loomis, W.F. 1998.
 
