@@ -1,4 +1,5 @@
-Phenotype: DG1058 small, aberrant fruiting body
+DG1058 <br>
+Phenotype: small, aberrant fruiting body
 
 [[https://user-images.githubusercontent.com/1349602/228916125-e769f17c-680e-431e-8036-e1f43931aff9.jpg]]
 
