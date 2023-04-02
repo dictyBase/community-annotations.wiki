@@ -1,7 +1,7 @@
 Phenotype: yellow mounds
 
 
-[[https://user-images.githubusercontent.com/1349602/229360651-e8eea19d-113d-4925-95dd-5ed5ea1b836c.jpg]]
+[[https://user-images.githubusercontent.com/1349602/229367117-a336b29e-353e-4408-b80b-b20bfaf288cc.jpg]]
 
 Iranfar, N. and Loomis, W.F. 1998.
 
