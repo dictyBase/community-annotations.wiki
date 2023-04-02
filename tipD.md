@@ -1,7 +1,7 @@
 Phenotype: multiple tips in mound
 
 
-[[https://user-images.githubusercontent.com/1349602/229362153-fbff9a00-af6b-4830-9812-76fcbf48f5ba.jpg]]
+[[https://user-images.githubusercontent.com/1349602/229367152-c8441118-d868-49b9-9eb9-7d192b971ae1.jpg]]
 
 Iranfar, N. and Loomis, W.F. 1998.
 
