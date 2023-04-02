@@ -1,7 +1,7 @@
 Phenotype: aggregate negative / agg-
 
 
-[[https://user-images.githubusercontent.com/1349602/229357901-6416d5c5-7857-4e6f-93e4-fe134312b2f5.jpg]]
+[[https://user-images.githubusercontent.com/1349602/229358725-921041c2-b1c8-479c-a790-6f5268d2e683.jpg]]
 
 Iranfar, N. and Loomis, W.F. 1998.
 
