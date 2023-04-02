@@ -1,7 +1,7 @@
 DG1016 <br>
 Phenotype: arrests at finger stage
  
-[[https://user-images.githubusercontent.com/1349602/228914133-36cbb228-4b2c-46eb-890f-ed8ebe5b9599.jpg]]    
+[[[comB-DG1016](https://user-images.githubusercontent.com/1349602/229345943-ab00f8d5-6c45-42fc-8c48-2aaa6e1d1d43.jpg)]] 
                                               
 
   
