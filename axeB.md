@@ -1,4 +1,4 @@
-Mutated in derivatives of strains AX2 and AX3;<br>
+Mutated in derivatives of strains AX2 and AX3/AX4;<br>
 substituted by 749bp fragment of chromosome 1 sequence<br>
    
 Edited from [GenBank HF565448](https://www.ncbi.nlm.nih.gov/nuccore/HF565448)
